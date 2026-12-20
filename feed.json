@@ -1,19 +1,55 @@
 {
-  "generated": "2026-12-20T01:36:37.052Z",
+  "generated": "2026-12-20T07:28:10.400Z",
   "count": 300,
   "clusters": [
     {
-      "title": "Kentucky frat bros allegedly torture opossum to death while laughing: ‘He’s a real deal killer’",
-      "pub": 1797730452000,
+      "title": "Doctors could have saved my husband's life - but they let him die",
+      "pub": 1797751657000,
+      "lean": "ct",
+      "cat": "Health",
+      "single": true,
+      "versions": [
+        {
+          "title": "Doctors could have saved my husband's life - but they let him die",
+          "deck": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+          "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+          "pub": 1797751657000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "My Favorite Phones Of 2026, Ranked",
+      "pub": 1797751378000,
+      "lean": "ct",
+      "cat": "Technology",
+      "single": true,
+      "versions": [
+        {
+          "title": "My Favorite Phones Of 2026, Ranked",
+          "deck": "I get to test every phone, and so I have a lot of opinions.",
+          "link": "https://www.forbes.com/sites/bensin/2026/12/20/my-favorite-phones-of-2026-ranked/",
+          "pub": 1797751378000,
+          "src": "FORB",
+          "srcFull": "Forbes",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Utah ski town slams parking offenders with steep fines: ‘Need to feel the pain’",
+      "pub": 1797751157000,
       "lean": "lr",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "Kentucky frat bros allegedly torture opossum to death while laughing: ‘He’s a real deal killer’",
-          "deck": "A rowdy group of Kentucky frat bros allegedly tortured an opossum to death outside an off-campus fraternity house in vile footage posted online.",
-          "link": "https://nypost.com/2026/12/19/us-news/kentucky-frat-bros-allegedly-torture-opossum-to-death-while-laughing-hes-a-real-deal-killer/",
-          "pub": 1797730452000,
+          "title": "Utah ski town slams parking offenders with steep fines: ‘Need to feel the pain’",
+          "deck": "Brighton, Utah, has raised its fine for first-time illegal parking to $500 as local leaders crack down on ski traffic in Big Cottonwood Canyon.",
+          "link": "https://nypost.com/2026/12/20/us-news/utah-ski-town-slams-parking-offenders-with-steep-fines/",
+          "pub": 1797751157000,
           "src": "NYP",
           "srcFull": "New York Post",
           "lean": "lr"
@@ -21,17 +57,89 @@
       ]
     },
     {
-      "title": "\"None Of Them Bid\": Shale's Last Great Hope Is Two Miles Down, And It's Good For Seven Months Of US Oil Output",
-      "pub": 1797730200000,
+      "title": "4 charged in deadly campsite shooting of Florida State student",
+      "pub": 1797751003000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "4 charged in deadly campsite shooting of Florida State student",
+          "deck": "Four men were charged Friday in connection with last month’s shooting death of 19-year-old Florida State University student Carey Vinson, who was on a camping trip.",
+          "link": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564",
+          "pub": 1797751003000,
+          "src": "NBC",
+          "srcFull": "NBC News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Arizona wife sentenced to death for having ‘secret lover’ kill partner, mother-in-law: ‘Fueled by greed and sex’",
+      "pub": 1797750909000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Arizona wife sentenced to death for having ‘secret lover’ kill partner, mother-in-law: ‘Fueled by greed and sex’",
+          "deck": "An Arizona woman was sentenced to death for hiring her \"secret lover\" to kill her transitioning wife and mother-in-law in a heinous plot \"fueled by greed and sex.",
+          "link": "https://nypost.com/2026/12/20/us-news/arizona-wife-kimberly-lacount-sentenced-to-death-for-having-secret-lover-kill-partner-mother-in-law/",
+          "pub": 1797750909000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
+      "pub": 1797750538000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
+          "deck": "The jagged consequences of artificial intelligence.",
+          "link": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+          "pub": 1797750538000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Ancient woodland purchase expands nature reserve",
+      "pub": 1797750349000,
+      "lean": "ct",
+      "cat": "Science",
+      "single": true,
+      "versions": [
+        {
+          "title": "Ancient woodland purchase expands nature reserve",
+          "deck": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+          "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+          "pub": 1797750349000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Japan Issues 'Megaquake' Warning For 182 Municipalities After Magnitude 7.4 Earthquake Off Hokkaido",
+      "pub": 1797750000000,
       "lean": "lr",
       "cat": "Business",
       "single": true,
       "versions": [
         {
-          "title": "\"None Of Them Bid\": Shale's Last Great Hope Is Two Miles Down, And It's Good For Seven Months Of US Oil Output",
-          "deck": "\"None Of Them Bid\": Shale's Last Great Hope Is Two Miles Down, And It's Good For Seven Months Of US Oil Output Nineteen months ago, in May 2025, the biggest independent driller in the Permian told the world that US shale had peaked.",
-          "link": "https://www.zerohedge.com/energy/none-them-bid-shales-last-great-hope-two-miles-down-and-its-good-seven-months-us-oil-output",
-          "pub": 1797730200000,
+          "title": "Japan Issues 'Megaquake' Warning For 182 Municipalities After Magnitude 7.4 Earthquake Off Hokkaido",
+          "deck": "Japan Issues 'Megaquake' Warning For 182 Municipalities After Magnitude 7.",
+          "link": "https://www.zerohedge.com/weather/japan-issues-megaquake-warning-182-municipalities-after-magnitude-74-earthquake-hokkaido",
+          "pub": 1797750000000,
           "src": "ZH",
           "srcFull": "ZeroHedge",
           "lean": "lr"
@@ -39,17 +147,71 @@
       ]
     },
     {
-      "title": "Lily Collins no-shows ‘Emily in Paris’ event after learning JD Vance would attend",
-      "pub": 1797729929000,
+      "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+      "pub": 1797749502000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+          "deck": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
+          "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+          "pub": 1797749502000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Senate passes landmark college sports bill, sending it to Trump",
+      "pub": 1797749294000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Senate passes landmark college sports bill, sending it to Trump",
+          "deck": "The Senate voted early Sunday morning to pass the Protect College Sports Act, a landmark piece of legislation seeking to regulate the growing business of college sports.",
+          "link": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+          "pub": 1797749294000,
+          "src": "HILL",
+          "srcFull": "The Hill",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "The food banks relieving Christmas anxiety",
+      "pub": 1797749232000,
+      "lean": "ct",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "The food banks relieving Christmas anxiety",
+          "deck": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+          "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+          "pub": 1797749232000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Ruben Prey finally has his St. John’s breakout — with a big compliment from DePaul coach",
+      "pub": 1797748897000,
       "lean": "lr",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "Lily Collins no-shows ‘Emily in Paris’ event after learning JD Vance would attend",
-          "deck": "According to Vanity Fair, Collins, 37, was expected to appear at French Ambassador Aurélien Lechevallier's residence in Washington, D.",
-          "link": "https://pagesix.com/2026/12/19/media/lily-collins-no-shows-emily-in-paris-event-after-learning-jd-vance-would-attend/",
-          "pub": 1797729929000,
+          "title": "Ruben Prey finally has his St. John’s breakout — with a big compliment from DePaul coach",
+          "deck": "He has begun to emerge following a slow start.",
+          "link": "https://nypost.com/2026/12/20/sports/ruben-prey-finally-has-his-st-johns-breakout-against-depaul/",
+          "pub": 1797748897000,
           "src": "NYP",
           "srcFull": "New York Post",
           "lean": "lr"
@@ -57,17 +219,1142 @@
       ]
     },
     {
-      "title": "Homeland Security vows to ‘hunt down’ agitators behind vile anti-ICE imagery on LA building",
-      "pub": 1797729859000,
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "pub": 1797748655000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+          "deck": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+          "pub": 1797748655000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Serbia seeks international help in explosives blast probe",
+      "pub": 1797748624000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Serbia seeks international help in explosives blast probe",
+          "deck": "Serbian officials have not ruled out sabotage as a possible explanation for the explosion.",
+          "link": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+          "pub": 1797748624000,
+          "src": "CBS",
+          "srcFull": "CBS News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Thomas Castellanos gets yet another controversial call after week of CFP eligibility turmoil",
+      "pub": 1797748104000,
       "lean": "lr",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "Homeland Security vows to ‘hunt down’ agitators behind vile anti-ICE imagery on LA building",
-          "deck": "The 10-story projection appeared Monday on the Metropolitan Detention Center.",
-          "link": "https://nypost.com/2026/12/19/us-news/dhs-vows-to-prosecute-anti-ice-agitators-behind-graphic-hanging-projection-on-la-federal-building/",
-          "pub": 1797729859000,
+          "title": "Thomas Castellanos gets yet another controversial call after week of CFP eligibility turmoil",
+          "deck": "Texas Tech QB Thomas Castellanos survived a controversial non-fumble call, but Miami prevailed in double overtime to win their CFP matchup.",
+          "link": "https://nypost.com/2026/12/20/sports/texas-techs-thomas-castellanos-gets-yet-another-controversial-call-after-cfp-eligibility-turmoil/",
+          "pub": 1797748104000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "pub": 1797748031000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": false,
+      "versions": [
+        {
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "deck": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "pub": 1797748031000,
+          "src": "NPR",
+          "srcFull": "NPR",
+          "lean": "ll"
+        },
+        {
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "deck": "TEL AVIV, Israel (AP) — Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+          "link": "https://www.newsnationnow.com/top-headlines/ap-top-headlines/israel-biggest-protest-eisenkot-took-office/",
+          "pub": 1797746942000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Miami stuns Texas Tech in double overtime in back-and-forth CFP thriller",
+      "pub": 1797747339000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Miami stuns Texas Tech in double overtime in back-and-forth CFP thriller",
+          "deck": "Down late in regulation, then behind again in overtime, Darian Mensah and Miami found a way to extend the season and keep national-title hopes alive.",
+          "link": "https://nypost.com/2026/12/20/sports/miami-stuns-texas-tech-in-double-overtime-in-cfp-thriller/",
+          "pub": 1797747339000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "'I don't bounce any more' - Whitaker still jumping at 71",
+      "pub": 1797746892000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "'I don't bounce any more' - Whitaker still jumping at 71",
+          "deck": "At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.",
+          "link": "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss",
+          "pub": 1797746892000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+      "pub": 1797746407000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+          "deck": "More than 40 people were killed in the explosion this month, and many other missing workers are feared dead.",
+          "link": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+          "pub": 1797746407000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount",
+      "pub": 1797746400000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount",
+          "deck": "US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount Summary:NYT Reports US Intel to Blame Russia for Serbian TNT Factory Explosion From Cyberattacks to EU Defense Plant Fires: Where's the red line?",
+          "link": "https://www.zerohedge.com/geopolitical/cyberattack-hitting-polands-energy-giant-mysterious-explosions-eu-defense-plans-has",
+          "pub": 1797746400000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "pub": 1797745721000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Dozens injured as Israel anti-government protests turn violent",
+          "deck": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "pub": 1797745721000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Devin Haney Schools Liam Paro, Shifts Focus To 'Get Back' Vs. Ryan Garcia",
+      "pub": 1797745291000,
+      "lean": "ct",
+      "cat": "Technology",
+      "single": true,
+      "versions": [
+        {
+          "title": "Devin Haney Schools Liam Paro, Shifts Focus To 'Get Back' Vs. Ryan Garcia",
+          "deck": "Devin Haney beat Liam Paro by unanimous decision (118-109, 117-110, 119-108) to unify the WBO and IBF welterweight titles, and set his sights on Ryan Garcia.",
+          "link": "https://www.forbes.com/sites/brianmazique/2026/12/20/devin-haney-schools-liam-paro-shifts-focus-to-get-back-vs-ryan-garcia/",
+          "pub": 1797745291000,
+          "src": "FORB",
+          "srcFull": "Forbes",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
+      "pub": 1797745054000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
+          "deck": "Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.",
+          "link": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss",
+          "pub": 1797745054000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Trump To Meet Kim Jong-Un 'Sometime Next Year' - Says US Troops Could Exit Korea",
+      "pub": 1797744600000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump To Meet Kim Jong-Un 'Sometime Next Year' - Says US Troops Could Exit Korea",
+          "deck": "Trump To Meet Kim Jong-Un 'Sometime Next Year' - Says US Troops Could Exit Korea To the surprises of many, President Trump announced Friday that he expects to meet North Korean leader Kim Jong Un next year, though Pyongyang has not confirmed or reciprocated the messaging.",
+          "link": "https://www.zerohedge.com/geopolitical/trump-meet-kim-jong-un-sometime-next-year-says-us-troops-could-exit-korea",
+          "pub": 1797744600000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "pub": 1797744403000,
+      "lean": "ct",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "deck": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+          "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "pub": 1797744403000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Cowboys vs. Rams prediction, best bet: Sean McVay outwits Brian Schottenheimer",
+      "pub": 1797744300000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Cowboys vs. Rams prediction, best bet: Sean McVay outwits Brian Schottenheimer",
+          "deck": "It’s been a tale of two seasons for two disappointing NFC powers.",
+          "link": "https://nypost.com/2026/12/20/betting/cowboys-vs-rams-prediction-nfl-week-15-odds-picks-best-bets/",
+          "pub": 1797744300000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Rick Pitino sees positive St. John’s signs amid Ian Jackson’s shooting slump",
+      "pub": 1797743543000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Rick Pitino sees positive St. John’s signs amid Ian Jackson’s shooting slump",
+          "deck": "Rick Pitino believes Ian Jackson took a positive step forward Saturday night, even if his long-range shooting continues to be off.",
+          "link": "https://nypost.com/2026/12/20/sports/rick-pitino-sees-positive-st-johns-signs-amid-ian-jacksons-shooting-slump/",
+          "pub": 1797743543000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Bills one win from top AFC seed after key win over Bears",
+      "pub": 1797743058000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Bills one win from top AFC seed after key win over Bears",
+          "deck": "Josh Allen threw four touchdown passes and the Bills rallied from a 14-point, first-half deficit to beat the Chicago Bears and clinch Buffalo its sixth AFC East title in seven years.",
+          "link": "https://nypost.com/2026/12/20/sports/bills-one-win-from-top-afc-seed-after-key-win-over-bears/",
+          "pub": 1797743058000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+      "pub": 1797742922000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "deck": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+          "pub": 1797742922000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+      "pub": 1797742866000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+          "deck": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
+          "link": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+          "pub": 1797742866000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Saudi Arabia Suffers Another Big Wave Of Houthi Strikes On Energy Facilities",
+      "pub": 1797742800000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Saudi Arabia Suffers Another Big Wave Of Houthi Strikes On Energy Facilities",
+          "deck": "Saudi Arabia Suffers Another Big Wave Of Houthi Strikes On Energy Facilities With the war in Yemen still raging, the Houthis on Friday announced fresh waves of attacks specifically targeting Saudi Arabia's oil and gas facilities, as well as power stations.",
+          "link": "https://www.zerohedge.com/geopolitical/saudi-arabia-suffers-another-big-wave-houthi-strikes-energy-facilities",
+          "pub": 1797742800000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Trump Teases Release of Government 'Weaponization' Documents",
+      "pub": 1797742327000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump Teases Release of Government 'Weaponization' Documents",
+          "deck": "President Donald Trump took to Truth Social to tease the release of alleged government “weaponization” documents.",
+          "link": "https://www.newsweek.com/trump-teases-release-of-government-weaponization-documents-12843612",
+          "pub": 1797742327000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
+      "pub": 1797742066000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
+          "deck": "Four people were killed Saturday in the third U.",
+          "link": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
+          "pub": 1797742066000,
+          "src": "CBS",
+          "srcFull": "CBS News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Can ICE Use Your Flight Information to Find You at the Airport?",
+      "pub": 1797741977000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Can ICE Use Your Flight Information to Find You at the Airport?",
+          "deck": "A lawsuit aims to block TSA from sharing passenger information to assist ICE with identifying and arresting travelers.",
+          "link": "https://www.newsweek.com/can-ice-use-your-flight-information-to-find-you-at-the-airport-12843555",
+          "pub": 1797741977000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Watch: Tourists Bring Lawn Chairs To Oman Coast For Live View Of Burning Tankers",
+      "pub": 1797741000000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Watch: Tourists Bring Lawn Chairs To Oman Coast For Live View Of Burning Tankers",
+          "deck": "Watch: Tourists Bring Lawn Chairs To Oman Coast For Live View Of Burning Tankers Viral footage is circulating from Oman’s Musandam Peninsula which shows locals and tourists casually lounging along the coastline, calmly sipping tea and coffee while watching oil tankers burn offshore after being hit by naval mines laid by Iran's IRGC.",
+          "link": "https://www.zerohedge.com/geopolitical/watch-tourists-bring-lawn-chairs-oman-coast-live-view-burning-hormuz-tankers",
+          "pub": 1797741000000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Pete DeBoer says Islanders power-play metrics look good — even if results are only coming now",
+      "pub": 1797740158000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Pete DeBoer says Islanders power-play metrics look good — even if results are only coming now",
+          "deck": "Pete DeBoer believed the Islanders were close to a breakthrough on the power play, and he told his team as much.",
+          "link": "https://nypost.com/2026/12/19/sports/pete-deboer-says-islanders-power-play-metrics-look-good-despite-results/",
+          "pub": 1797740158000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
+      "pub": 1797740150000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Homan vows ICE will step up arrests next year: 'You ain't seen s--- yet'",
+          "deck": "White House border czar Tom Homan vowed Saturday that Immigration and Customs Enforcement (ICE) would only increase its arrests in the new year even as Democrats say they will fight the administration’s deportation campaign when they take control of Congress.",
+          "link": "https://thehill.com/homenews/administration/6293007-tom-homan-tpusa-ice-more-arrests/",
+          "pub": 1797740150000,
+          "src": "HILL",
+          "srcFull": "The Hill",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "pub": 1797740107000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "deck": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "pub": 1797740107000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+      "pub": 1797739654000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+          "deck": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+          "pub": 1797739654000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Two-Thirds Of Households Own Homes, Which Is Why Affordability Never Gets Fixed",
+      "pub": 1797739200000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Two-Thirds Of Households Own Homes, Which Is Why Affordability Never Gets Fixed",
+          "deck": "Two-Thirds Of Households Own Homes, Which Is Why Affordability Never Gets Fixed Authored by Lance Roberts via RIA,Affordability Crisis: The One Thing No One Really Wants To FixThe affordability crisis is real, but it was brought on by policies most voters still want, and undoing them would hurt the people who own the assets.",
+          "link": "https://www.zerohedge.com/personal-finance/two-thirds-households-own-homes-which-why-affordability-never-gets-fixed",
+          "pub": 1797739200000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "St. John’s fends off surging DePaul to open Big East play with crucial win",
+      "pub": 1797739150000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "St. John’s fends off surging DePaul to open Big East play with crucial win",
+          "deck": "One minute and 12 seconds into the second half, Rick Pitino called a timeout.",
+          "link": "https://nypost.com/2026/12/19/sports/st-johns-fends-off-depaul-to-open-big-east-play-with-win/",
+          "pub": 1797739150000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Senate confirms final Trump district court judge of 119th Congress",
+      "pub": 1797738867000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Senate confirms final Trump district court judge of 119th Congress",
+          "deck": "The Senate in a rare Saturday night session voted to confirm Brian Meyers to be the U.",
+          "link": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
+          "pub": 1797738867000,
+          "src": "HILL",
+          "srcFull": "The Hill",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Thune predicts socialists will harm Democrats in 2028",
+      "pub": 1797738844000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Thune predicts socialists will harm Democrats in 2028",
+          "deck": "Senate Majority Leader John Thune (R-SD) said Saturday he believes the socialist wing of the Democratic Party will harm its candidates in the 2028 presidential election.",
+          "link": "https://www.washingtonexaminer.com/news/senate/4840817/thune-predicts-socialists-harm-democrats-2028/",
+          "pub": 1797738844000,
+          "src": "EXAM",
+          "srcFull": "Washington Examiner",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Cubs infielder Matt Shaw says ‘Jesus has already won’ during heartfelt TPUSA speech",
+      "pub": 1797738671000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Cubs infielder Matt Shaw says ‘Jesus has already won’ during heartfelt TPUSA speech",
+          "deck": "Chicago Cubs player Matt Shaw spoke at Turning Point USA's AmericaFest about his Christian faith and how it guided him through an injury-riddled season.",
+          "link": "https://nypost.com/2026/12/19/media/cubs-matt-shaw-says-jesus-has-already-won-at-turning-point-usa-event/",
+          "pub": 1797738671000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "James Cook Fuming After Bills Rob Him of Possible TD in Favor of Josh Allen",
+      "pub": 1797738438000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "James Cook Fuming After Bills Rob Him of Possible TD in Favor of Josh Allen",
+          "deck": "The Bills failed to score a touchdown after getting to the one-yard line in the first half against the Bears.",
+          "link": "https://www.newsweek.com/sports/nfl/james-cook-fuming-after-bills-rob-him-of-possible-td-in-favor-of-josh-allen-12843595",
+          "pub": 1797738438000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+      "pub": 1797737872000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+          "deck": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+          "pub": 1797737872000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Tenn. vice principal is accused of sexually assaulting students. His sick spree could go back two decades",
+      "pub": 1797737714000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Tenn. vice principal is accused of sexually assaulting students. His sick spree could go back two decades",
+          "deck": "Jeremy Lorenz, 48, was indicted by a grand jury and arrested Tuesday on allegations involving students when he worked for Loudon County Schools, with some of the abuse reportedly happening on school property, according to Fox and the Loudon County Sheriff’s Office.",
+          "link": "https://nypost.com/2026/12/19/us-news/tennessee-vice-principal-allegedly-assaulted-students-in-abuse-spree-and-authorities-fear-it-could-go-back-two-decades/",
+          "pub": 1797737714000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Map Shows Largest Somali Communities as Trump Faces Deportation Backlash",
+      "pub": 1797737683000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Map Shows Largest Somali Communities as Trump Faces Deportation Backlash",
+          "deck": "From Ohio to Minnesota and Washington, Somali communities built over decades face uncertainty under Trump's deportation plans.",
+          "link": "https://www.newsweek.com/map-shows-largest-somali-communities-as-trump-faces-deportation-backlash-12843554",
+          "pub": 1797737683000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Seahawks get huge playoff boost with win while dealing fatal blow to Eagles",
+      "pub": 1797737533000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Seahawks get huge playoff boost with win while dealing fatal blow to Eagles",
+          "deck": "It was beyond halftime when Joe Milton connected with DeVonta Smith on a 77-yard touchdown pass, so it was too long to call it just a slow start for the Seattle Seahawks.",
+          "link": "https://nypost.com/2026/12/19/sports/seahawks-get-huge-playoff-boost-with-win-eliminate-eagles/",
+          "pub": 1797737533000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "New Israeli PM Gives Hamas Four Months To Disarm, Or Face Restart Of Gaza War",
+      "pub": 1797737400000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "New Israeli PM Gives Hamas Four Months To Disarm, Or Face Restart Of Gaza War",
+          "deck": "New Israeli PM Gives Hamas Four Months To Disarm, Or Face Restart Of Gaza War New Israeli Prime Minister Gadi Eisenkot has given Hamas a fresh ultimatum and deadline at a moment the US-backed Gaza peace and disarmanent deal has been implemented at much slower than expected pace.",
+          "link": "https://www.zerohedge.com/geopolitical/new-israeli-pm-gives-hamas-four-months-disarm-or-face-restart-gaza-war",
+          "pub": 1797737400000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "California killer who sparked massive 33-hour manhunt caught trying to escape prison again",
+      "pub": 1797737300000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "California killer who sparked massive 33-hour manhunt caught trying to escape prison again",
+          "deck": "A judge sentenced him to life without the possibility of parole in March 2026.",
+          "link": "https://nypost.com/2026/12/19/us-news/convicted-killer-eric-j-abril-caught-in-california-mens-colony-escape-attempt/",
+          "pub": 1797737300000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Steve Sarkisian Has High Praise for Arch Manning After Texas’ CFP Blowout",
+      "pub": 1797737033000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Steve Sarkisian Has High Praise for Arch Manning After Texas’ CFP Blowout",
+          "deck": "The Texas quarterback led his team to a 44-18 win over Boise State in the CFP first round.",
+          "link": "https://www.newsweek.com/sports/ncaa/steve-sarkisian-has-high-praise-for-arch-manning-after-texas-cfp-blowout-12843588",
+          "pub": 1797737033000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Cade Klubnik has ‘grown so much’ in Jets QB room with Geno Smith as mentor",
+      "pub": 1797736954000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Cade Klubnik has ‘grown so much’ in Jets QB room with Geno Smith as mentor",
+          "deck": "Cade Klubnik has had way more mental reps than physical ones this season, but the rookie quarterback believes he has improved drastically in his first pro season with the Jets.",
+          "link": "https://nypost.com/2026/12/19/sports/cade-klubnik-has-grown-so-much-as-jets-qb-with-geno-smith-as-mentor/",
+          "pub": 1797736954000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "When is the 2026 winter solstice, and what does it mean?",
+      "pub": 1797736828000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "When is the 2026 winter solstice, and what does it mean?",
+          "deck": "This year the winter solstice occurs on 21 December - but what does it mean?",
+          "link": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
+          "pub": 1797736828000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "FIU uses artificial intelligence to advance medicine and research",
+      "pub": 1797736505000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "FIU uses artificial intelligence to advance medicine and research",
+          "deck": "FIU uses AI to advance cancer treatment and detect pollution in Biscayne Bay, cutting underwater robot routes by 92%.",
+          "link": "https://www.newsnationnow.com/business/tech/ai/fiu-ai-medicine-and-research/",
+          "pub": 1797736505000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Parents outraged after teacher allegedly caught watching porn in school let off with a warning",
+      "pub": 1797736012000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Parents outraged after teacher allegedly caught watching porn in school let off with a warning",
+          "deck": "Illinois parents are outraged after a teacher who was allegedly caught watching porn during work hours received only a written warning from the school board, a report said.",
+          "link": "https://nypost.com/2026/12/19/us-news/parents-outraged-after-teacher-caught-watching-porn-in-school-only-receives-warning-letter-report/",
+          "pub": 1797736012000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Affordability Crisis: The One Thing No One Really Wants To Fix",
+      "pub": 1797735600000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Affordability Crisis: The One Thing No One Really Wants To Fix",
+          "deck": "Affordability Crisis: The One Thing No One Really Wants To Fix Authored by Lance Roberts via RIA,Key TakeawaysLabor's share of corporate income hit a postwar low in Q3 2026, even after stripping out depreciation.",
+          "link": "https://www.zerohedge.com/economics/affordability-crisis-one-thing-no-one-really-wants-fix",
+          "pub": 1797735600000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Michael Goodwin: Mamdani and Hochul offer lip service to Jacky Liang — as fears over NYC crime skyrocket",
+      "pub": 1797735598000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Michael Goodwin: Mamdani and Hochul offer lip service to Jacky Liang — as fears over NYC crime skyrocket",
+          "deck": "The age and violent history of the top defendant, along with widespread public outrage from Asian New Yorkers, mark Jacky Liang's case as a seminal moment of our era.",
+          "link": "https://nypost.com/2026/12/19/opinion/michael-goodwin-mamdani-and-hochul-offer-lip-service-to-jacky-liang-as-fears-over-nyc-crime-skyrocket/",
+          "pub": 1797735598000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Jets ready to prove their worth against a flawed Cardinals team",
+      "pub": 1797735378000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Jets ready to prove their worth against a flawed Cardinals team",
+          "deck": "Get ready for desperation in the desert.",
+          "link": "https://nypost.com/2026/12/19/sports/jets-ready-to-prove-their-worth-against-flawed-cardinals/",
+          "pub": 1797735378000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+      "pub": 1797735366000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+          "deck": "U.S. officials reportedly suspect Russian operatives are to blame for the series of deadly blasts at a Serbian explosives factory last week, which killed at least 16 people and injured over 1,700 others. The government believes the explosions may have been the work of Russia’s intelligence service, the GRU, The New York Times reported Saturday...",
+          "link": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+          "pub": 1797735366000,
+          "src": "HILL",
+          "srcFull": "The Hill",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Wake Forest Given Stern Warning About College Football Playoff Matchup vs. Texas",
+      "pub": 1797735206000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Wake Forest Given Stern Warning About College Football Playoff Matchup vs. Texas",
+          "deck": "Wake Forest must navigate a major coaching change while preparing for one of its biggest tests of the season.",
+          "link": "https://www.newsweek.com/sports/ncaa/wake-forest-given-stern-warning-about-college-football-playoff-matchup-vs-texas-12843572",
+          "pub": 1797735206000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth",
+      "pub": 1797735057000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth",
+          "deck": "Ohio’s Supreme Court upheld the state’s ban on providing hormone therapy and puberty blockers to transgender individuals under 18 for the purpose of assisting with gender transitions on Saturday.",
+          "link": "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/",
+          "pub": 1797735057000,
+          "src": "EXAM",
+          "srcFull": "Washington Examiner",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Texas' Ryan Wingo Achieves Rare Feat Joining DeVonta Smith, Justin Jefferson",
+      "pub": 1797735014000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Texas' Ryan Wingo Achieves Rare Feat Joining DeVonta Smith, Justin Jefferson",
+          "deck": "The wide receiver helped lead the Longhorns to a 44-18 win over Boise State on Saturday.",
+          "link": "https://www.newsweek.com/sports/ncaa/texas-ryan-wingo-achieves-rare-feat-joining-devonta-smith-justin-jefferson-12843570",
+          "pub": 1797735014000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Bucks stripped of two first-round picks, fined $15 million over Gary Trent Jr. contract scandal",
+      "pub": 1797734693000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Bucks stripped of two first-round picks, fined $15 million over Gary Trent Jr. contract scandal",
+          "deck": "The Bucks have a rough path back to contention as they're off to the worst start in franchise history.",
+          "link": "https://nypost.com/2026/12/19/sports/bucks-hit-with-major-penalties-over-gary-trent-jr-contract/",
+          "pub": 1797734693000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Kat Dennings recalls brutal body-shaming after studio exec demanded her ‘thunderous’ arms be hidden",
+      "pub": 1797734675000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Kat Dennings recalls brutal body-shaming after studio exec demanded her ‘thunderous’ arms be hidden",
+          "deck": "Dennings previously defended Billie Eilish against body shamers.",
+          "link": "https://pagesix.com/2026/12/19/celebrity-news/kat-dennings-recalls-studio-exec-body-shaming-her-over-her-arms/",
+          "pub": 1797734675000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Alabama’s Former Four-Star Linebacker Makes Decision About Future",
+      "pub": 1797734533000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Alabama’s Former Four-Star Linebacker Makes Decision About Future",
+          "deck": "Former four-star Alabama linebacker Duke Johnson II reportedly plans to enter the transfer portal after two seasons.",
+          "link": "https://www.newsweek.com/sports/ncaa/alabamas-former-four-star-linebacker-makes-decision-about-future-12843571",
+          "pub": 1797734533000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "\"10/10 Smokeshow\": Israeli Intelligence Asset Tried To Honeypot Young Trump White House Aide",
+      "pub": 1797734100000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "\"10/10 Smokeshow\": Israeli Intelligence Asset Tried To Honeypot Young Trump White House Aide",
+          "deck": "\"10/10 Smokeshow\": Israeli Intelligence Asset Tried To Honeypot Young Trump White House Aide On Thursday the NY Post revealed that Israeli intelligence tried to cultivate a relationship with a young White House aide during an official visit to Israel in 2025.",
+          "link": "https://www.zerohedge.com/geopolitical/1010-smokeshow-israeli-intelligence-asset-tried-honeypot-young-trump-white-house-aide",
+          "pub": 1797734100000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Stowaway nabbed on airliner in Hawaii",
+      "pub": 1797734052000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Stowaway nabbed on airliner in Hawaii",
+          "deck": "Police arrested the unidentified stowaway Wednesday after he drew the suspicion of passengers on the Hawaiian Airlines flight.",
+          "link": "https://www.newsnationnow.com/crime/stowaway-with-warrant-sneaks-onto-hawaii-plane/",
+          "pub": 1797734052000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "China Parades Its Shark-Nosed Reaper Rival, Days Before The US Restarts The Reaper Line",
+      "pub": 1797733800000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "China Parades Its Shark-Nosed Reaper Rival, Days Before The US Restarts The Reaper Line",
+          "deck": "China Parades Its Shark-Nosed Reaper Rival, Days Before The US Restarts The Reaper Line If you want to know what a military is worried about, look at its battlefield.",
+          "link": "https://www.zerohedge.com/geopolitical/china-parades-its-shark-nosed-reaper-rival-days-us-restarts-reaper-line",
+          "pub": 1797733800000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Oklahoma Gets Welcome News About Standout Defensive Tackle’s Future",
+      "pub": 1797732295000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Oklahoma Gets Welcome News About Standout Defensive Tackle’s Future",
+          "deck": "Oklahoma defensive tackle Jayden Jackson will reportedly return for his senior season following a career year.",
+          "link": "https://www.newsweek.com/sports/ncaa/oklahoma-gets-welcome-news-about-standout-defensive-tackles-future-12843561",
+          "pub": 1797732295000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "$121 Million OnlyFans Star Reveals Why Her Income Cratered 35%",
+      "pub": 1797732060000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "$121 Million OnlyFans Star Reveals Why Her Income Cratered 35%",
+          "deck": "$121 Million OnlyFans Star Reveals Why Her Income Cratered 35% OnlyFans star Sophie Rain, who has grossed $121 million on the platform since joining in 2023, says artificial intelligence is eating her business, with her monthly gross earnings down 35% between May and October.",
+          "link": "https://www.zerohedge.com/economics/onlyfans-star-sophie-rain-blames-surprising-culprit-earnings-plunge-after-raking-121",
+          "pub": 1797732060000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "pub": 1797732053000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "deck": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "pub": 1797732053000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Tritium Leak In Wisconsin Gives Worker 100 Chest X-Rays Worth Of Radiation, Cause Still Unknown",
+      "pub": 1797732000000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Tritium Leak In Wisconsin Gives Worker 100 Chest X-Rays Worth Of Radiation, Cause Still Unknown",
+          "deck": "Tritium Leak In Wisconsin Gives Worker 100 Chest X-Rays Worth Of Radiation, Cause Still Unknown It's been a rough stretch for radioactive housekeeping.",
+          "link": "https://www.zerohedge.com/markets/tritium-leak-wisconsin-gives-worker-100-chest-x-rays-worth-radiation-cause-still-unknown",
+          "pub": 1797732000000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Thunder’s Roster Suffers Yet Another Devastating Loss Due to Injury",
+      "pub": 1797731914000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Thunder’s Roster Suffers Yet Another Devastating Loss Due to Injury",
+          "deck": "Oklahoma City Thunder guard Ajay Mitchell will reportedly miss the remainder of the season with a serious knee injury.",
+          "link": "https://www.newsweek.com/sports/nba/thunders-roster-suffers-yet-another-devastating-loss-due-to-injury-12843556",
+          "pub": 1797731914000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+      "pub": 1797730757000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+          "deck": "Some might point to the Nvidia scandal to make a case that capitalism has failed, but step back and you realize that our system, when left alone, does just fine.",
+          "link": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/",
+          "pub": 1797730757000,
           "src": "NYP",
           "srcFull": "New York Post",
           "lean": "lr"
@@ -111,28 +1398,10 @@
       ]
     },
     {
-      "title": "Feds sound alarm on 2028 LA Olympics security: ‘Hand adversaries an unnecessary advantage’",
-      "pub": 1797729537000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Feds sound alarm on 2028 LA Olympics security: ‘Hand adversaries an unnecessary advantage’",
-          "deck": "White House and US Intelligence officials said officials risk losing a vital tool for federal and local authorities to prevent potential bloodshed at the Games.",
-          "link": "https://nypost.com/2026/12/19/us-news/feds-warn-lapse-of-surveillance-law-could-threaten-2028-la-olympics-security/",
-          "pub": 1797729537000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
       "pub": 1797729327000,
       "lean": "ct",
-      "cat": "World",
+      "cat": "Politics",
       "single": true,
       "versions": [
         {
@@ -201,24 +1470,6 @@
       ]
     },
     {
-      "title": "What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
-      "pub": 1797728748000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
-          "deck": "He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.",
-          "link": "https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html",
-          "pub": 1797728748000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
       "title": "Ukraine Goes 'Tungsten-Maxxing' With Next-Gen Anti-Drone Ammo",
       "pub": 1797728400000,
       "lean": "lr",
@@ -240,7 +1491,7 @@
       "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
       "pub": 1797728375000,
       "lean": "ll",
-      "cat": "World",
+      "cat": "Politics",
       "single": true,
       "versions": [
         {
@@ -255,74 +1506,20 @@
       ]
     },
     {
-      "title": "What to know about the automatic draft",
+      "title": "What to know about automatic draft registration",
       "pub": 1797728181000,
       "lean": "ct",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "What to know about the automatic draft",
+          "title": "What to know about automatic draft registration",
           "deck": "Effective Friday, millions of young men are set to be automatically registered into the military draft pool, the database from which individuals could be called up to fight should conscription take place — something that hasn’t happened since 1973.",
           "link": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
           "pub": 1797728181000,
           "src": "HILL",
           "srcFull": "The Hill",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Attorney for family killed in Florida Learjet crash blasts FAA flight data recorder rules",
-      "pub": 1797728155000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Attorney for family killed in Florida Learjet crash blasts FAA flight data recorder rules",
-          "deck": "Robert A. Clifford, a Chicago attorney representing relatives of Adam Robinson, Helen Sharp, and their children, Emma, 4, and Charlie, 2, faulted the Federal Aviation Administration in a news release following the release of a preliminary federal report Wednesday.",
-          "link": "https://nypost.com/2026/12/19/us-news/attorney-for-family-killed-in-florida-learjet-crash-criticizes-faa-for-allowing-plane-to-operate-without-flight-data-recorder/",
-          "pub": 1797728155000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast",
-      "pub": 1797728140000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast",
-          "deck": "Its operators were wearing Santa hats in an apparent attempt to blend in with the festive maritime traffic.",
-          "link": "https://nypost.com/2026/12/19/us-news/smugglers-disguise-migrant-boat-with-christmas-lights-and-santa-hats-to-sneak-into-san-diego-parade/",
-          "pub": 1797728140000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Arch Manning pours it on in Texas’ resounding CFP first-round win",
-      "pub": 1797727946000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Arch Manning pours it on in Texas’ resounding CFP first-round win",
-          "deck": "Manning and Wingo connected for Texas’ first two scores as the Longhorns jumped to a 24-0 lead by halftime.",
-          "link": "https://nypost.com/2026/12/19/sports/arch-manning-pours-it-on-in-texas-resounding-cfp-first-round-win/",
-          "pub": 1797727946000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -381,24 +1578,6 @@
       ]
     },
     {
-      "title": "Dead humpback whale washes up off Long Island coast in shocking sighting",
-      "pub": 1797727742000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Dead humpback whale washes up off Long Island coast in shocking sighting",
-          "deck": "Officials are conducting a necropsy after a 27-foot female humpback whale washed up dead on Jones Beach on Long Island, New York.",
-          "link": "https://nypost.com/2026/12/19/us-news/dead-humpback-whale-washes-up-off-long-island-coast-in-shocking-sighting/",
-          "pub": 1797727742000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
       "pub": 1797727550000,
       "lean": "ll",
@@ -413,24 +1592,6 @@
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Mike Brown bewildered by Knicks’ ‘middle school’ defensive breakdowns",
-      "pub": 1797727503000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Mike Brown bewildered by Knicks’ ‘middle school’ defensive breakdowns",
-          "deck": "Mike Brown slammed the Knicks' defensive flaws after a 108-105 loss to the Wizards, while Jalen Brunson missed two key late free throws.",
-          "link": "https://nypost.com/2026/12/19/sports/mike-brown-bewildered-by-knicks-middle-school-defensive-breakdowns/",
-          "pub": 1797727503000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -467,24 +1628,6 @@
           "src": "BBC",
           "srcFull": "BBC News",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Tiger Woods makes intimate admission about Vanessa Trump relationship",
-      "pub": 1797727152000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Tiger Woods makes intimate admission about Vanessa Trump relationship",
-          "deck": "Tiger Woods does not speak much about his relationship with Vanessa Trump.",
-          "link": "https://nypost.com/2026/12/19/sports/tiger-woods-intimate-admission-vanessa-trump-relationship/",
-          "pub": 1797727152000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -543,24 +1686,6 @@
       ]
     },
     {
-      "title": "Israel foils ‘complex’ Hamas terror plot, arrests 230 suspects in West Bank crackdown",
-      "pub": 1797726887000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Israel foils ‘complex’ Hamas terror plot, arrests 230 suspects in West Bank crackdown",
-          "deck": "Israeli forces thwarted a “complex” Hamas terror plot in the West Bank and arrested 230 suspects in separate operations across the territory, the IDF said, vowing to expand its counterterrorism campaign to protect Israeli civilians.",
-          "link": "https://nypost.com/2026/12/19/world-news/israel-foils-hamas-terror-plot-arrests-230-suspects-in-west-bank-operations/",
-          "pub": 1797726887000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Melania Trump fires back at Massie over Epstein files insinuation",
       "pub": 1797726853000,
       "lean": "ct",
@@ -575,24 +1700,6 @@
           "src": "HILL",
           "srcFull": "The Hill",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Brute stabbed by vigilante after punching NYC bus driver dies",
-      "pub": 1797726793000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Brute stabbed by vigilante after punching NYC bus driver dies",
-          "deck": "Tieral Davis, of Queens, allegedly punched the driver, 49, in the arm at 20th Avenue and Parsons Boulevard in Whitestone during a dispute around 7:45 a.",
-          "link": "https://nypost.com/2026/12/19/us-news/brute-stabbed-by-vigilante-after-punching-nyc-bus-driver-dies/",
-          "pub": 1797726793000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -615,42 +1722,6 @@
       ]
     },
     {
-      "title": "Rangers-Islanders rivalry finally has playoff stakes again",
-      "pub": 1797726621000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Rangers-Islanders rivalry finally has playoff stakes again",
-          "deck": "The Rangers trail the Islanders by one point in the Metro Division as the Battle of New York resumes with major playoff implications at UBS Arena.",
-          "link": "https://nypost.com/2026/12/19/sports/rangers-islanders-rivalry-finally-has-playoff-stakes-again/",
-          "pub": 1797726621000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Timothée Chalamet hosts the last ‘SNL’ of 2026—Here’s where to watch it",
-      "pub": 1797726600000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Timothée Chalamet hosts the last ‘SNL’ of 2026—Here’s where to watch it",
-          "deck": "Chalamet becomes a four-timer tonight, as he hosts his second holiday episode.",
-          "link": "https://pagesix.com/2026/12/19/entertainment/how-to-watch-timothee-chalamet-host-the-last-snl-of-2026/",
-          "pub": 1797726600000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Pro-Israel Donors Want Rubio In The Race. A Vance Run Could Keep Him Out",
       "pub": 1797726600000,
       "lean": "lr",
@@ -665,24 +1736,6 @@
           "src": "ZH",
           "srcFull": "ZeroHedge",
           "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-      "pub": 1797726527000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-          "deck": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-          "pub": 1797726527000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
         }
       ]
     },
@@ -705,42 +1758,6 @@
       ]
     },
     {
-      "title": "California taxi company accused of massive Medi-Cal fraud scheme involving rides to drug treatment clinic",
-      "pub": 1797726379000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "California taxi company accused of massive Medi-Cal fraud scheme involving rides to drug treatment clinic",
-          "deck": "The agency acknowledged that the unusually high volume of trips should have raised red flags sooner.",
-          "link": "https://nypost.com/2026/12/19/health/silicon-valley-taxi-company-accused-of-medicaid-fraud-over-drug-clinic-rides/",
-          "pub": 1797726379000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "India's Kumar extends Asia record as Aspinall shines",
-      "pub": 1797726121000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "India's Kumar extends Asia record as Aspinall shines",
-          "deck": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
-          "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-          "pub": 1797726121000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Discovering birdsong's secret language during my painful year",
       "pub": 1797725869000,
       "lean": "ct",
@@ -759,20 +1776,20 @@
       ]
     },
     {
-      "title": "Islanders rookie Quinn Finley already earning Pete DeBoer’s trust",
-      "pub": 1797725833000,
-      "lean": "lr",
-      "cat": "Politics",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "pub": 1797725814000,
+      "lean": "ct",
+      "cat": "World",
       "single": true,
       "versions": [
         {
-          "title": "Islanders rookie Quinn Finley already earning Pete DeBoer’s trust",
-          "deck": "22-year-old rookie Quinn Finley scored his first NHL goal in the Islanders' 3-2 win over Vegas, quickly earning the trust of coach Pete DeBoer.",
-          "link": "https://nypost.com/2026/12/19/sports/islanders-rookie-quinn-finley-already-earning-pete-deboers-trust/",
-          "pub": 1797725833000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
+          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "deck": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+          "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+          "pub": 1797725814000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
         }
       ]
     },
@@ -791,24 +1808,6 @@
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Russian spies behind deadly Serbian explosives factory blasts: US intelligence",
-      "pub": 1797725787000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Russian spies behind deadly Serbian explosives factory blasts: US intelligence",
-          "deck": "A series of “extremely powerful” blasts ripped through an explosives factory near Serbia’s capital Belgrade last Saturday, killing at least 16 people and injuring another 1,770.",
-          "link": "https://nypost.com/2026/12/19/world-news/russian-spies-behind-deadly-serbian-defense-facility-blast/",
-          "pub": 1797725787000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -867,92 +1866,20 @@
       ]
     },
     {
-      "title": "What recent legal battles mean for St. John’s — and what’s coming next",
-      "pub": 1797725395000,
+      "title": "Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.6 GW AI Campus",
+      "pub": 1797725209000,
       "lean": "lr",
-      "cat": "Politics",
+      "cat": "Business",
       "single": true,
       "versions": [
         {
-          "title": "What recent legal battles mean for St. John’s — and what’s coming next",
-          "deck": "It was another wild week in the continued legal world of major college sports.",
-          "link": "https://nypost.com/2026/12/19/sports/what-ncaa-eligibility-legal-battles-mean-for-st-johns/",
-          "pub": 1797725395000,
-          "src": "NYP",
-          "srcFull": "New York Post",
+          "title": "Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.6 GW AI Campus",
+          "deck": "Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.",
+          "link": "https://www.zerohedge.com/energy/valar-atomics-wants-456-nuclear-reactors-utah-desert-power-96-gw-ai-campus",
+          "pub": 1797725209000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
           "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Police officers injured as Israel anti-government protests turn violent",
-      "pub": 1797725123000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Police officers injured as Israel anti-government protests turn violent",
-          "deck": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "pub": 1797725123000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "NYC Christmas shoppers swarm counterfeit markets on Canal Street for last-minute gifts",
-      "pub": 1797725086000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "NYC Christmas shoppers swarm counterfeit markets on Canal Street for last-minute gifts",
-          "deck": "A last-minute shopping spree is taking place on Canal Street, where desperate bargain hunters go to haggle with street vendors for gifting friends and family.",
-          "link": "https://nypost.com/2026/12/19/us-news/christmas-shoppers-flock-to-nycs-canal-street-for-counterfeit-designer-goods/",
-          "pub": 1797725086000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Anthony Edwards takes ‘crybaby’ shot at Luka Doncic after Lakers-Timberwolves game",
-      "pub": 1797725007000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Anthony Edwards takes ‘crybaby’ shot at Luka Doncic after Lakers-Timberwolves game",
-          "deck": "Timberwolves star Anthony Edwards did not approve of Luka Dončić’s antics during Friday night’s NBA game and used his dog to make that clear.",
-          "link": "https://nypost.com/2026/12/19/sports/anthony-edwards-crybaby-luka-doncic-lakers-timberwolves-game/",
-          "pub": 1797725007000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "pub": 1797724896000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Donnarumma slips up again to leave questions over Man City keeper",
-          "deck": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-          "pub": 1797724896000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
         }
       ]
     },
@@ -1065,6 +1992,24 @@
       ]
     },
     {
+      "title": "New arrests in connection with deadly campground shooting",
+      "pub": 1797723809000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "New arrests in connection with deadly campground shooting",
+          "deck": "Four men were arrested in connection with a shooting that led to the death of 19-year-old Carey Vinson at a Florida campground last month.",
+          "link": "https://www.nbcnews.com/nightly-news/video/new-arrests-in-connection-with-deadly-campground-shooting-275599941780",
+          "pub": 1797723809000,
+          "src": "NBC",
+          "srcFull": "NBC News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
       "title": "‘Positive’ Update Emerges on Buccaneers RB Bucky Irving Before Saints Game",
       "pub": 1797723799000,
       "lean": "ct",
@@ -1076,24 +2021,6 @@
           "deck": "Irving has had people around the league worried about his mental health after a string of odd social media posts.",
           "link": "https://www.newsweek.com/sports/nfl/positive-update-emerges-on-buccaneers-rb-bucky-irving-before-saints-game-12843428",
           "pub": 1797723799000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "California Spent $16B on a Bullet Train. Where Is It?",
-      "pub": 1797723640000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "California Spent $16B on a Bullet Train. Where Is It?",
-          "deck": "California's long-awaited bullet train has cost the state about $16 billion, with passenger ridership not projected until 2033.",
-          "link": "https://www.newsweek.com/california-spent-16b-on-a-bullet-train-where-is-it-12843365",
-          "pub": 1797723640000,
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
@@ -1209,24 +2136,6 @@
       ]
     },
     {
-      "title": "Packers Could Be Forced to Make Josh Jacobs Decision Fans Have Been Asking For",
-      "pub": 1797722508000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Packers Could Be Forced to Make Josh Jacobs Decision Fans Have Been Asking For",
-          "deck": "Packers RB Josh Jacobs has had a tumultuous season, and it could end with Green Bay cutting the Pro Bowler to save some money.",
-          "link": "https://www.newsweek.com/sports/nfl/packers-could-be-forced-to-make-josh-jacobs-decision-fans-have-been-asking-for-12843319",
-          "pub": 1797722508000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Briefings against King over Lords plan must stop, says No 10",
       "pub": 1797722486000,
       "lean": "ct",
@@ -1240,24 +2149,6 @@
           "pub": 1797722486000,
           "src": "BBC",
           "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Knicks Receive Good News About Championship Rings Following Delay",
-      "pub": 1797722330000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Knicks Receive Good News About Championship Rings Following Delay",
-          "deck": "Not every member of the New York Knicks received championship rings.",
-          "link": "https://www.newsweek.com/sports/nba/knicks-receive-good-news-about-championship-rings-following-delay-12843381",
-          "pub": 1797722330000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
           "lean": "ct"
         }
       ]
@@ -1335,24 +2226,6 @@
       ]
     },
     {
-      "title": "Ravens Kicker Who Ended Their 2025 Season Returns to Scene of Crime Week 15",
-      "pub": 1797721120000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Ravens Kicker Who Ended Their 2025 Season Returns to Scene of Crime Week 15",
-          "deck": "Baltimore kicker Tyler Loop missed a pivotal 44-yard field goal against the Steelers last year that cost them the season.",
-          "link": "https://www.newsweek.com/sports/nfl/ravens-kicker-who-ended-their-2025-season-returns-to-scene-of-crime-week-15-12843340",
-          "pub": 1797721120000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
       "pub": 1797720939000,
       "lean": "ll",
@@ -1371,42 +2244,6 @@
       ]
     },
     {
-      "title": "Braylon Staley Posts 5-Word Response After Drop Costs Tennessee in CFP Loss",
-      "pub": 1797720808000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Braylon Staley Posts 5-Word Response After Drop Costs Tennessee in CFP Loss",
-          "deck": "Tennessee wide receiver Braylon Staley sent a message after his drop cost the Volunteers in a loss to Iowa in the CFP on Saturday.",
-          "link": "https://www.newsweek.com/sports/ncaa/braylon-staley-posts-response-after-drop-tennessee-iowa-12843356",
-          "pub": 1797720808000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Bears Can Reach Heights of 1985 Super Bowl Team With Win Over Bills",
-      "pub": 1797720758000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Bears Can Reach Heights of 1985 Super Bowl Team With Win Over Bills",
-          "deck": "The Chicago Bears are looking to do something they haven't done in 40 years with a win over the Buffalo Bills.",
-          "link": "https://www.newsweek.com/sports/nfl/bears-can-reach-heights-of-1985-super-bowl-team-with-win-over-bills-12843339",
-          "pub": 1797720758000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Carlson says Trump, Miller 'betrayed' voters",
       "pub": 1797720644000,
       "lean": "ct",
@@ -1420,78 +2257,6 @@
           "pub": 1797720644000,
           "src": "HILL",
           "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Titans OT Hit With Hefty Fine for Confrontation of Lions S Who Punched Him",
-      "pub": 1797720407000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Titans OT Hit With Hefty Fine for Confrontation of Lions S Who Punched Him",
-          "deck": "There was a little soap opera action at Ford Field last Sunday.",
-          "link": "https://www.newsweek.com/sports/nfl/titans-ot-hit-with-hefty-fine-for-confrontation-of-lions-s-who-punched-him-12843241",
-          "pub": 1797720407000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Boise State QB Emotional After Suffering Injury in Texas CFP Game",
-      "pub": 1797720249000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Boise State QB Emotional After Suffering Injury in Texas CFP Game",
-          "deck": "Boise State quarterback Maddux Madsen was emotional after leaving Saturday's CFP game against Texas.",
-          "link": "https://www.newsweek.com/sports/ncaa/boise-state-qb-madsen-emotional-head-injury-texas-cfp-game-12843153",
-          "pub": 1797720249000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Iowa's CFP Win Over Tennessee Reveals Alarming Stat for the SEC",
-      "pub": 1797719873000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Iowa's CFP Win Over Tennessee Reveals Alarming Stat for the SEC",
-          "deck": "Iowa's win over Tennessee in the College Football Playoff means something very concerning for the SEC.",
-          "link": "https://www.newsweek.com/sports/ncaa/iowas-cfp-win-over-tennessee-reveals-alarming-stat-for-the-sec-12843264",
-          "pub": 1797719873000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Former All-Conference WR Entering Portal After Lost Year at Illinois",
-      "pub": 1797719516000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Former All-Conference WR Entering Portal After Lost Year at Illinois",
-          "deck": "A 6-foot-5 wide receiver earned all-conference honors at FIU.",
-          "link": "https://www.newsweek.com/sports/ncaa/former-all-conference-wr-entering-portal-after-lost-year-at-illinois-12843122",
-          "pub": 1797719516000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
           "lean": "ct"
         }
       ]
@@ -1706,24 +2471,6 @@
           "deck": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
           "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
           "pub": 1797717749000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Doctors could have saved my husband's life - but they let him die",
-      "pub": 1797717666000,
-      "lean": "ct",
-      "cat": "Health",
-      "single": true,
-      "versions": [
-        {
-          "title": "Doctors could have saved my husband's life - but they let him die",
-          "deck": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
-          "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-          "pub": 1797717666000,
           "src": "BBC",
           "srcFull": "BBC News",
           "lean": "ct"
@@ -1955,7 +2702,7 @@
       "versions": [
         {
           "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
-          "deck": "Commerce Secretary Howard Lutnick testified on Capitol Hill as New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
+          "deck": "Commerce Secretary Howard Lutnick testified on Capitol Hill, New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
           "link": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data",
           "pub": 1797716130000,
           "src": "FoxB",
@@ -2560,7 +3307,7 @@
     },
     {
       "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "pub": 1797708093000,
+      "pub": 1797708094000,
       "lean": "ll",
       "cat": "World",
       "single": true,
@@ -2569,7 +3316,7 @@
           "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
           "deck": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage.",
           "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "pub": 1797708093000,
+          "pub": 1797708094000,
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
@@ -2811,24 +3558,6 @@
       ]
     },
     {
-      "title": "WATCH LIVE: Vance to speak at TPUSA’s ‘AmericaFest’ amid 2028 speculation",
-      "pub": 1797705506000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "WATCH LIVE: Vance to speak at TPUSA’s ‘AmericaFest’ amid 2028 speculation",
-          "deck": "Vice President JD Vance is set to speak at Turning Point USA’s national conference, dubbed AmericaFest, on Saturday at 2 p.",
-          "link": "https://www.washingtonexaminer.com/news/white-house/4840687/watch-live-vance-speak-tpusa-americafest/",
-          "pub": 1797705506000,
-          "src": "EXAM",
-          "srcFull": "Washington Examiner",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
       "pub": 1797705474000,
       "lean": "ll",
@@ -2861,24 +3590,6 @@
           "src": "FORB",
           "srcFull": "Forbes",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Trump Pushes Through $7BN Israel Arms Package Just Before Lawmakers' Holiday Recess",
-      "pub": 1797705000000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Trump Pushes Through $7BN Israel Arms Package Just Before Lawmakers' Holiday Recess",
-          "deck": "Trump Pushes Through $7BN Israel Arms Package Just Before Lawmakers' Holiday Recess Via Middle East EyeUS President Donald Trump's administration has moved to advance nearly $7bn in arms sales to Israel, ignoring objections from senior congressional Democrats and bypassing a longstanding congressional review process.",
-          "link": "https://www.zerohedge.com/political/trump-pushes-through-7bn-israel-arms-package-just-lawmakers-holiday-recess",
-          "pub": 1797705000000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
         }
       ]
     },
@@ -2919,46 +3630,10 @@
       ]
     },
     {
-      "title": "Three dead in Londonderry house fire",
-      "pub": 1797704857000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Three dead in Londonderry house fire",
-          "deck": "Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.",
-          "link": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-          "pub": 1797704857000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
-      "pub": 1797704824000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
-          "deck": "Sen. Cory Booker (D-N.J.) is taking a hardline stand against President Trump’s controversial nominee to the 5th Circuit Court of Appeals that some GOP lawmakers worry could keep Congress working up until Christmas or even past it. Booker is trying to drag out the timing of Senate votes on what’s left of Trump’s lame-duck agenda...",
-          "link": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
-          "pub": 1797704824000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Doomscroll, Interrupted",
       "pub": 1797704821000,
       "lean": "ll",
-      "cat": "Politics",
+      "cat": "Opinion",
       "single": true,
       "versions": [
         {
@@ -3027,42 +3702,6 @@
       ]
     },
     {
-      "title": "MLB ends pride uniforms for all 30 teams",
-      "pub": 1797704021000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "MLB ends pride uniforms for all 30 teams",
-          "deck": "Major League Baseball is ending its Pride Night uniforms, it wrote in a memo to all 30 teams explaining the changes.",
-          "link": "https://www.washingtonexaminer.com/sports/4840667/mlb-ends-pride-uniforms-for-all-30-teams/",
-          "pub": 1797704021000,
-          "src": "EXAM",
-          "srcFull": "Washington Examiner",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Burchett: ‘If Texas can go blue, Tennessee can’",
-      "pub": 1797704018000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Burchett: ‘If Texas can go blue, Tennessee can’",
-          "deck": "Rep. Tim Burchett (R-Tenn.) raised concerns about his home state, Tennessee, possibly turning blue in the near future noting that the Republican Party is failing to reach young voters and are losing their support. “If Texas can go blue, Tennessee can,” Burchett said during an interview with Todd Starnes, pointing to the Democrats’ stunning wins...",
-          "link": "https://thehill.com/homenews/state-watch/6292724-burchett-tennessee-gop-shift/",
-          "pub": 1797704018000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Brook defended after ugly dismissal in first Test",
       "pub": 1797703744000,
       "lean": "ct",
@@ -3120,7 +3759,7 @@
       "title": "Why has America become such a miserable place?",
       "pub": 1797703200000,
       "lean": "ct",
-      "cat": "Politics",
+      "cat": "Opinion",
       "single": true,
       "versions": [
         {
@@ -3128,42 +3767,6 @@
           "deck": "Recent polling indicates that only 18 percent of Americans are satisfied with the country's direction as rising costs and eroding social trust contribute to a sense of national decline.",
           "link": "https://thehill.com/opinion/6286833-american-dream-dead/",
           "pub": 1797703200000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Real-Life 'Catch Me If You Can': Convicted Hacker Flees In Rented Plane, Resurfaces In Moscow With Fugitive Ex-Cop John Mark Dougan",
-      "pub": 1797703200000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Real-Life 'Catch Me If You Can': Convicted Hacker Flees In Rented Plane, Resurfaces In Moscow With Fugitive Ex-Cop John Mark Dougan",
-          "deck": "Real-Life 'Catch Me If You Can': Convicted Hacker Flees In Rented Plane, Resurfaces In Moscow With Fugitive Ex-Cop John Mark Dougan Convicted hacker Andrew Mahn - who disappeared last Sunday in a rented plane from New Hampshire while still on federal supervised release, says he is now in Moscow, after the aircraft was found abandoned at a small airfield outside Montreal.",
-          "link": "https://www.zerohedge.com/geopolitical/convicted-hacker-vanishes-rented-plane-turns-video-moscow-another-us-fugitive",
-          "pub": 1797703200000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Nearly 6 in 10 Americans support death penalty: Survey",
-      "pub": 1797702691000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Nearly 6 in 10 Americans support death penalty: Survey",
-          "deck": "Nearly 60 percent of Americans support the death penalty, according to a new survey.",
-          "link": "https://thehill.com/homenews/state-watch/6292711-americans-support-of-death-penalty/",
-          "pub": 1797702691000,
           "src": "HILL",
           "srcFull": "The Hill",
           "lean": "ct"
@@ -3184,24 +3787,6 @@
           "pub": 1797701552000,
           "src": "NYP",
           "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Zelensky's Worst Nightmare: Gen. Zaluzhnyi Preps Presidential Bid After Quitting London Post",
-      "pub": 1797701400000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Zelensky's Worst Nightmare: Gen. Zaluzhnyi Preps Presidential Bid After Quitting London Post",
-          "deck": "Zelensky's Worst Nightmare: Gen.",
-          "link": "https://www.zerohedge.com/geopolitical/zelenskys-worst-nightmare-gen-zaluzhnyi-preps-presidential-bid-after-quitting-london",
-          "pub": 1797701400000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
           "lean": "lr"
         }
       ]
@@ -3262,7 +3847,7 @@
     },
     {
       "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-      "pub": 1797700470000,
+      "pub": 1797700471000,
       "lean": "ll",
       "cat": "Politics",
       "single": true,
@@ -3271,7 +3856,7 @@
           "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
           "deck": "The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.",
           "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-          "pub": 1797700470000,
+          "pub": 1797700471000,
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
@@ -3369,24 +3954,6 @@
       ]
     },
     {
-      "title": "Auto Loan Delinquencies Just Blew Past Their 2010 Peak... And That's Only One Of Twelve Xmas Warning Signs",
-      "pub": 1797699600000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Auto Loan Delinquencies Just Blew Past Their 2010 Peak... And That's Only One Of Twelve Xmas Warning Signs",
-          "deck": "Auto Loan Delinquencies Just Blew Past Their 2010 Peak.",
-          "link": "https://www.zerohedge.com/markets/auto-loan-delinquencies-just-blew-past-their-2010-peak-and-thats-only-one-twelve-xmas",
-          "pub": 1797699600000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Luigi Mangione Sentenced to More Than 35 Years in Prison. What Happens Next?",
       "pub": 1797699597000,
       "lean": "ll",
@@ -3455,24 +4022,6 @@
           "src": "HILL",
           "srcFull": "The Hill",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "\"New Age Moses\" Arrested In Wild Fraud Case",
-      "pub": 1797697734000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "\"New Age Moses\" Arrested In Wild Fraud Case",
-          "deck": "\"New Age Moses\" Arrested In Wild Fraud Case A California pastor who dubbed himself the \"New Age Moses\" was arrested Thursday for allegedly using church donations to bankroll a lavish lifestyle that included three Teslas and a $19,000-a-month beachfront home while one of his congregants slept in a car.",
-          "link": "https://www.zerohedge.com/markets/new-age-moses-arrested-wild-fraud-case",
-          "pub": 1797697734000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
         }
       ]
     },
@@ -3642,7 +4191,7 @@
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "pub": 1797695999000,
       "lean": "ct",
-      "cat": "Politics",
+      "cat": "World",
       "single": true,
       "versions": [
         {
@@ -3747,24 +4296,6 @@
       ]
     },
     {
-      "title": "An Inconvenient Truth For Al Gore: Democrats Rediscover Fossil Fuels After A Generation Of Climate Hysteria",
-      "pub": 1797694200000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "An Inconvenient Truth For Al Gore: Democrats Rediscover Fossil Fuels After A Generation Of Climate Hysteria",
-          "deck": "An Inconvenient Truth For Al Gore: Democrats Rediscover Fossil Fuels After A Generation Of Climate Hysteria Democrats spent years waging an information war against fossil fuels, bombarding the American public with apocalyptic warnings of an imminent \"climate crisis\" to a \"boiling planet\" to \"code red for humanity\" only to advance their corrupt green agenda that did more to line the pockets of lefty NGOs than to actually solve the climate crisis because there wasn't one.",
-          "link": "https://www.zerohedge.com/weather/inconvenient-truth-al-gore-democrats-rediscover-fossil-fuels-after-generation-climate",
-          "pub": 1797694200000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Major international airline ends flights after nearly 40 years",
       "pub": 1797693902000,
       "lean": "ct",
@@ -3779,24 +4310,6 @@
           "src": "NWSN",
           "srcFull": "NewsNation",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.6 GW AI Campus",
-      "pub": 1797692809000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.6 GW AI Campus",
-          "deck": "Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.",
-          "link": "https://www.zerohedge.com/energy/valar-atomics-wants-456-nuclear-reactors-utah-desert-power-96-gw-ai-campus",
-          "pub": 1797692809000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
         }
       ]
     },
@@ -3923,24 +4436,6 @@
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "China Nukes 'Dune: Part Three' Screening After Dalai Lama Controversy Crosses Beijing's Censorship 'Red Line'",
-      "pub": 1797691352000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "China Nukes 'Dune: Part Three' Screening After Dalai Lama Controversy Crosses Beijing's Censorship 'Red Line'",
-          "deck": "China Nukes 'Dune: Part Three' Screening After Dalai Lama Controversy Crosses Beijing's Censorship 'Red Line' Hollywood increasingly relies on China, the world's second-largest film market, to turn a profit.",
-          "link": "https://www.zerohedge.com/geopolitical/china-nukes-dune-part-three-screening-after-dalai-lama-controversy-crosses-beijings",
-          "pub": 1797691352000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
         }
       ]
     },
@@ -4125,24 +4620,6 @@
       ]
     },
     {
-      "title": "West End star 'unnerved' after hotel staff entered room",
-      "pub": 1797687940000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "West End star 'unnerved' after hotel staff entered room",
-          "deck": "Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.",
-          "link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss",
-          "pub": 1797687940000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Israel's New Government Needs To Repair Its Friendships",
       "pub": 1797687309000,
       "lean": "lr",
@@ -4233,24 +4710,6 @@
       ]
     },
     {
-      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-      "pub": 1797687093000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-          "deck": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-          "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-          "pub": 1797687093000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
       "title": "The Corroding Foundations of American Capitalism",
       "pub": 1797686927000,
       "lean": "ll",
@@ -4272,7 +4731,7 @@
       "title": "Bob Woodward’s Secrets",
       "pub": 1797686721000,
       "lean": "ll",
-      "cat": "Politics",
+      "cat": "Opinion",
       "single": true,
       "versions": [
         {
@@ -4719,24 +5178,6 @@
       ]
     },
     {
-      "title": "Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assassin",
-      "pub": 1797685264000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assassin",
-          "deck": "Mangione Escapes Life Sentence As UnitedHealthcare CEO's Brother Rips 'Evil' Assassin Luigi Mangione was sentenced to more than 35 years in federal prison on Friday for stalking and gunning down UnitedHealthcare CEO Brian Thompson on a Midtown Manhattan sidewalk in December 2024 - short of the life term federal prosecutors sought, but well above the 25 years his lawyers asked for.",
-          "link": "https://www.zerohedge.com/political/mangione-escapes-life-sentence-unitedhealthcare-ceos-brother-rips-evil-assassin",
-          "pub": 1797685264000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
       "pub": 1797685205000,
       "lean": "ll",
@@ -4881,24 +5322,6 @@
       ]
     },
     {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "pub": 1797683878000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-          "deck": "Cinemas in several Chinese cities have also pulled advance screenings.",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-          "pub": 1797683878000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
       "pub": 1797683850000,
       "lean": "ll",
@@ -4971,24 +5394,6 @@
       ]
     },
     {
-      "title": "Journal That Retracted Paper Questioning Racial Preferences Now Admits There Were 'No Substantiated Reasons'",
-      "pub": 1797682800000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Journal That Retracted Paper Questioning Racial Preferences Now Admits There Were 'No Substantiated Reasons'",
-          "deck": "Journal That Retracted Paper Questioning Racial Preferences Now Admits There Were 'No Substantiated Reasons' Authored by Zachary Stieber via The Epoch Times,The American Heart Association is withdrawing its 2020 retraction of a paper that critically assessed how racial considerations had been used in admissions and hiring in medicine.",
-          "link": "https://www.zerohedge.com/medical/journal-retracted-paper-questioning-racial-preferences-now-admits-there-were-no",
-          "pub": 1797682800000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "New York's Crackdown on Amazon Could Be Seismic",
       "pub": 1797682698000,
       "lean": "lr",
@@ -5003,402 +5408,6 @@
           "src": "RCP",
           "srcFull": "RealClear Politics",
           "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "The potholes that swallowed a government",
-      "pub": 1797682500000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "The potholes that swallowed a government",
-          "deck": "Australia’s most heavily taxed state delivers a lesson in the limits of big government.",
-          "link": "https://www.washingtonpost.com/opinions/2026/12/19/big-government-meets-its-limits-down-under/",
-          "pub": 1797682500000,
-          "src": "WaPo",
-          "srcFull": "Washington Post",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Apple Home Collection Hands-On: LG Indoor Cam Plug-In With NFC Pairing And Privacy Mode",
-      "pub": 1797681657000,
-      "lean": "ct",
-      "cat": "Technology",
-      "single": true,
-      "versions": [
-        {
-          "title": "Apple Home Collection Hands-On: LG Indoor Cam Plug-In With NFC Pairing And Privacy Mode",
-          "deck": "Apple’s new smart home devices are now available.",
-          "link": "https://www.forbes.com/sites/davidphelan/2026/12/19/apple-home-collection-hands-on-lg-indoor-cam-plug-in-with-nfc-pairing-and-privacy-mode/",
-          "pub": 1797681657000,
-          "src": "FORB",
-          "srcFull": "Forbes",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Atlanta's Government Grocery Store Isn't the Success Story It Seems",
-      "pub": 1797681642000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Atlanta's Government Grocery Store Isn't the Success Story It Seems",
-          "deck": "The concept is gaining popularity among progressive leaders.",
-          "link": "https://reason.com/2026/12/19/atlantas-government-grocery-store-isnt-the-success-story-it-seems/",
-          "pub": 1797681642000,
-          "src": "REAS",
-          "srcFull": "Reason",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "The Case for ‘Normie’ Politicians",
-      "pub": 1797681627000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Case for ‘Normie’ Politicians",
-          "deck": "Christine Rosen, a senior fellow at the American Enterprise Institute, thinks it’s a problem that we’ve made politics “both our religion, entertainment and sport.",
-          "link": "https://www.nytimes.com/video/opinion/100000011351408/the-case-for-normie-politicians.html",
-          "pub": 1797681627000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Today in Supreme Court History: December 19, 1940",
-      "pub": 1797681626000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Today in Supreme Court History: December 19, 1940",
-          "deck": "12/19/1940: U.",
-          "link": "https://reason.com/volokh/2026/12/19/today-in-supreme-court-history-december-19-1940-8/",
-          "pub": 1797681626000,
-          "src": "REAS",
-          "srcFull": "Reason",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Trump Is Scrooged",
-      "pub": 1797681619000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "Trump Is Scrooged",
-          "deck": "The president doesn’t have a ghost of a chance with Democrats coming into power.",
-          "link": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html",
-          "pub": 1797681619000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "The Ripple Effect of a Girl’s Education",
-      "pub": 1797681607000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Ripple Effect of a Girl’s Education",
-          "deck": "Since its founding in 1993, CAMFED has supported the education of 9.",
-          "link": "https://www.nytimes.com/2026/12/19/opinion/communities-fund-camfed-education-girls.html",
-          "pub": 1797681607000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Defending Europe: NATO, Russia, and the Rise of the Far Right",
-      "pub": 1797681603000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Defending Europe: NATO, Russia, and the Rise of the Far Right",
-          "deck": "\"With grave doubts about the future of the U.",
-          "link": "https://time.com/article/2026/12/19/defending-europe-nato-russia-and-the-rise-of-the-far-right/",
-          "pub": 1797681603000,
-          "src": "TIME",
-          "srcFull": "TIME",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Dave Ramsey warns debt from holiday ‘easy payments’ could haunt shoppers well into spring",
-      "pub": 1797681602000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Dave Ramsey warns debt from holiday ‘easy payments’ could haunt shoppers well into spring",
-          "deck": "Dave Ramsey warns that holiday shoppers using buy-now, pay-later plans and credit cards could remain in debt well into the spring as US holiday retail sales are projected to exceed $1 trillion.",
-          "link": "https://www.foxbusiness.com/media/dave-ramsey-warns-debt-from-holiday-easy-payments-could-haunt-shoppers-well-spring",
-          "pub": 1797681602000,
-          "src": "FoxB",
-          "srcFull": "Fox Business",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "pub": 1797681601000,
-      "lean": "ll",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-          "deck": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-          "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-          "pub": 1797681601000,
-          "src": "CNBC",
-          "srcFull": "CNBC",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Hall monitor HRs and boring Zoomers killed the raunchy company holiday party — bring it back",
-      "pub": 1797681600000,
-      "lean": "lr",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "Hall monitor HRs and boring Zoomers killed the raunchy company holiday party — bring it back",
-          "deck": "The company Christmas party, once a treasured staple in American life and pop culture, has largely become anemic or simply nonexistent.",
-          "link": "https://nypost.com/2026/12/19/opinion/bring-back-the-naughty-office-holiday-party/",
-          "pub": 1797681600000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Congress is about to raise the bar on Seoul for wartime command",
-      "pub": 1797681600000,
-      "lean": "lr",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "Congress is about to raise the bar on Seoul for wartime command",
-          "deck": "When American lives are on the line, Washington has an obligation to put America’s national security interests first.",
-          "link": "https://www.washingtonexaminer.com/op-eds/4838442/wartime-operational-control-transfer-south-korea-trust-coordination-on-crises/",
-          "pub": 1797681600000,
-          "src": "EXAM",
-          "srcFull": "Washington Examiner",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "As in-laws take their property, these widows have no time to mourn",
-      "pub": 1797681489000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "As in-laws take their property, these widows have no time to mourn",
-          "deck": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices.",
-          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-          "pub": 1797681489000,
-          "src": "NPR",
-          "srcFull": "NPR",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "A Lame-Duck Trump Faces a Changing World",
-      "pub": 1797681300000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "A Lame-Duck Trump Faces a Changing World",
-          "deck": "American politics is at a turning point.",
-          "link": "https://www.nytimes.com/video/opinion/100000011351405/a-lame-duck-trump-faces-a-changing-world.html",
-          "pub": 1797681300000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Iran Blames Public's 'High Consumption' As Winter Gas Shortages Bite War-Damaged Grid",
-      "pub": 1797680400000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Iran Blames Public's 'High Consumption' As Winter Gas Shortages Bite War-Damaged Grid",
-          "deck": "Iran Blames Public's 'High Consumption' As Winter Gas Shortages Bite War-Damaged Grid Iranian leaders continue to scramble to get its nation of 90+ million people to abide by more disciplined power-saving consumption measures, at a moment fuel supplies to power plants and industrial plants are under threat by the US blockade and damaged infrastructure, as well as tightening sanctions and international isolation amid the war.",
-          "link": "https://www.zerohedge.com/markets/iran-blames-publics-high-consumption-winter-gas-shortages-bite-war-damaged-grid",
-          "pub": 1797680400000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
-      "pub": 1797679836000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
-          "deck": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.",
-          "link": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
-          "pub": 1797679836000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Spider-Man, Sportsbooks, and GTA VI: The Business of Culture in 2026",
-      "pub": 1797679740000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Spider-Man, Sportsbooks, and GTA VI: The Business of Culture in 2026",
-          "deck": "Plus: The Odyssey leads the Oscar shortlists, we review Avengers: Doomsday and Dune: Part 3 and scientists discover a new species of shrew.",
-          "link": "https://thedispatch.com/newsletter/morning/spider-man-sportsbooks-and-gta-vi-the-business-of-culture-in-2026/",
-          "pub": 1797679740000,
-          "src": "DISP",
-          "srcFull": "The Dispatch",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Short Story",
-      "pub": 1797679390000,
-      "lean": "ll",
-      "cat": "World",
-      "single": true,
-      "versions": [
-        {
-          "title": "Short Story",
-          "deck": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
-          "link": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-          "pub": 1797679390000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Designs sought for new public art trail",
-      "pub": 1797679354000,
-      "lean": "ct",
-      "cat": "Science",
-      "single": true,
-      "versions": [
-        {
-          "title": "Designs sought for new public art trail",
-          "deck": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
-          "link": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-          "pub": 1797679354000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Drug Laws Make It Harder To Fill a Prescription—and Easier To Break the Law",
-      "pub": 1797678041000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Drug Laws Make It Harder To Fill a Prescription—and Easier To Break the Law",
-          "deck": "State and federal lawmakers are imposing punitive restrictions based on a fundamentally flawed understanding of the overdose crisis.",
-          "link": "https://reason.com/2026/12/19/drug-laws-make-it-harder-to-fill-a-prescription-and-easier-to-break-the-law/",
-          "pub": 1797678041000,
-          "src": "REAS",
-          "srcFull": "Reason",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "The Canadian Books We Loved in 2026",
-      "pub": 1797678008000,
-      "lean": "ll",
-      "cat": "World",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Canadian Books We Loved in 2026",
-          "deck": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.",
-          "link": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
-          "pub": 1797678008000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
-      "pub": 1797678000000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
-          "deck": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
-          "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168",
-          "pub": 1797678000000,
-          "src": "NBC",
-          "srcFull": "NBC News",
-          "lean": "ll"
         }
       ]
     }
