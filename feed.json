@@ -1,19 +1,415 @@
 {
-  "generated": "2026-12-28T01:27:40.158Z",
+  "generated": "2026-12-28T08:36:18.298Z",
   "count": 300,
   "clusters": [
     {
-      "title": "Rangers hold off red-hot Blues after fast start for crucial win",
-      "pub": 1798421142000,
+      "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+      "pub": 1798446685000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+          "deck": "The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated.",
+          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "pub": 1798446685000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+      "pub": 1798446673000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+          "deck": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.",
+          "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+          "pub": 1798446673000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "\"We're Forced To Respond\": Putin Calls Up 286,000 Men As Fewer Russians Volunteer For War",
+      "pub": 1798446600000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "\"We're Forced To Respond\": Putin Calls Up 286,000 Men As Fewer Russians Volunteer For War",
+          "deck": "\"We're Forced To Respond\": Putin Calls Up 286,000 Men As Fewer Russians Volunteer For War Vladimir Putin on Friday ordered 286,000 men drafted into the Russian military in 2027, the second-largest call-up in a decade, as fewer Russians sign up to fight in Ukraine for pay.",
+          "link": "https://www.zerohedge.com/military/were-forced-respond-putin-calls-286000-men-fewer-russians-volunteer-war",
+          "pub": 1798446600000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "pub": 1798446563000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "deck": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798446563000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "U.S. launches strikes against Cuba, Trump announces",
+      "pub": 1798446553000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "U.S. launches strikes against Cuba, Trump announces",
+          "deck": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
+          "link": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+          "pub": 1798446553000,
+          "src": "CBS",
+          "srcFull": "CBS News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Here’s the latest.",
+      "pub": 1798446308000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Here’s the latest.",
+          "deck": "",
+          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+          "pub": 1798446308000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Key Moments in Trump’s Pressure Campaign Against Cuba",
+      "pub": 1798446166000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Key Moments in Trump’s Pressure Campaign Against Cuba",
+          "deck": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.",
+          "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
+          "pub": 1798446166000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Trump says U.S. launched 'precision strike' against Cuba",
+      "pub": 1798446042000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump says U.S. launched 'precision strike' against Cuba",
+          "deck": "Trump said the U.",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "pub": 1798446042000,
+          "src": "NPR",
+          "srcFull": "NPR",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Will Serbia’s New Government Take On Russia?",
+      "pub": 1798445548000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Will Serbia’s New Government Take On Russia?",
+          "deck": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order.",
+          "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+          "pub": 1798445548000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "US F-35s Strike Cuba: Trump Says Havana Drone Site Destroyed, Warns \"Much More Powerful\" Attack If Regime Retaliates",
+      "pub": 1798445400000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "US F-35s Strike Cuba: Trump Says Havana Drone Site Destroyed, Warns \"Much More Powerful\" Attack If Regime Retaliates",
+          "deck": "US F-35s Strike Cuba: Trump Says Havana Drone Site Destroyed, Warns \"Much More Powerful\" Attack If Regime Retaliates Summary:US Strikes Havana; Trump Says Cuban Drone, Missile Program \"Eliminated And Destroyed\"Trump Tells Fox News \"We Have A Chance To Free Cuba\"FAA 'Constrains' Florida Airspace US Military Buildup Accelerates In South Florida/Cuba22 'Tanker' Refueling Planes SpottedNGOs Prep Nationwide Protests Over Cuba, Spotlighting DSA's Havana Ties\"Locked And Loaded\": US Strikes Havana Drone",
+          "link": "https://www.zerohedge.com/geopolitical/us-military-buildup-accelerates-ngos-prep-nationwide-protests-over-cuba-spotlighting",
+          "pub": 1798445400000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "pub": 1798445181000,
+      "lean": "ll",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+          "deck": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "pub": 1798445181000,
+          "src": "CNBC",
+          "srcFull": "CNBC",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Trump announces ‘precision strike’ against Cuban military targets",
+      "pub": 1798444960000,
       "lean": "lr",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "Rangers hold off red-hot Blues after fast start for crucial win",
-          "deck": "The Rangers hit the right note coming out of the holiday break.",
-          "link": "https://nypost.com/2026/12/27/sports/rangers-hold-off-red-hot-blues-after-fast-start-for-crucial-win/",
-          "pub": 1798421142000,
+          "title": "Trump announces ‘precision strike’ against Cuban military targets",
+          "deck": "President Donald Trump said the United States launched a “precision strike” against Cuban missile and drone targets early Monday morning and threatened further strikes if Havana tries to build up its offensive military capabilities.",
+          "link": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/",
+          "pub": 1798444960000,
+          "src": "EXAM",
+          "srcFull": "Washington Examiner",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "China Fears Cuba Loss After Venezuela Surprise",
+      "pub": 1798444875000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "China Fears Cuba Loss After Venezuela Surprise",
+          "deck": "One year on from Nicolás Maduro’s capture in Venezuela, a U.",
+          "link": "https://www.newsweek.com/china-fears-cuba-loss-after-venezuela-surprise-12852016",
+          "pub": 1798444875000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Two Supermoons And Three Lunar Eclipses: Your 2027 Moon Guide",
+      "pub": 1798444800000,
+      "lean": "ct",
+      "cat": "Technology",
+      "single": true,
+      "versions": [
+        {
+          "title": "Two Supermoons And Three Lunar Eclipses: Your 2027 Moon Guide",
+          "deck": "From January’s Wolf Supermoon to December’s Cold Moon, here’s when every full moon of 2027 will occur — and which lunar events are worth marking on your calendar.",
+          "link": "https://www.forbes.com/sites/jamiecartereurope/2026/12/28/two-supermoons-and-three-lunar-eclipses-your-2027-moon-guide/",
+          "pub": 1798444800000,
+          "src": "FORB",
+          "srcFull": "Forbes",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Open Thread",
+      "pub": 1798444800000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Open Thread",
+          "deck": "What’s on your mind?",
+          "link": "https://reason.com/volokh/2026/12/28/open-thread-432/",
+          "pub": 1798444800000,
+          "src": "REAS",
+          "srcFull": "Reason",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "The Czars Were Very Lenient, Actually | Interview: Charles C. W. Cooke",
+      "pub": 1798444800000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "The Czars Were Very Lenient, Actually | Interview: Charles C. W. Cooke",
+          "deck": "We need to arm the billionaires.",
+          "link": "https://thedispatch.com/podcast/remnant/the-czars-were-very-lenient-actually-interview-charles-c-w-cooke/",
+          "pub": 1798444800000,
+          "src": "DISP",
+          "srcFull": "The Dispatch",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+      "pub": 1798444457000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+          "deck": "",
+          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+          "pub": 1798444457000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "British Airways Jet Flying To Kuala Lumpur Suddenly Thought It Was Over Russia",
+      "pub": 1798443900000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "British Airways Jet Flying To Kuala Lumpur Suddenly Thought It Was Over Russia",
+          "deck": "British Airways Jet Flying To Kuala Lumpur Suddenly Thought It Was Over Russia Britain's six largest airlines were fed fake GPS positions 2,355 times in the past year, and Russia is the prime suspect, the Telegraph reported Saturday.",
+          "link": "https://www.zerohedge.com/geopolitical/british-jets-were-told-they-were-somewhere-else-2355-times-russia-top-suspect",
+          "pub": 1798443900000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+      "pub": 1798443461000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+          "deck": "",
+          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
+          "pub": 1798443461000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+      "pub": 1798443181000,
+      "lean": "ct",
+      "cat": "Health",
+      "single": true,
+      "versions": [
+        {
+          "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+          "deck": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+          "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798443181000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "U.S. strikes Cuban drone and missile sites, Trump says",
+      "pub": 1798443088000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "U.S. strikes Cuban drone and missile sites, Trump says",
+          "deck": "The president said the strikes targeted a military facility and naval shipyard in the Port of Havana.",
+          "link": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/",
+          "pub": 1798443088000,
+          "src": "WaPo",
+          "srcFull": "Washington Post",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Calls for more work on long-term island wellbeing",
+      "pub": 1798443000000,
+      "lean": "ct",
+      "cat": "Health",
+      "single": true,
+      "versions": [
+        {
+          "title": "Calls for more work on long-term island wellbeing",
+          "deck": "Kate Wright plans to hear from different communities as part of her work with Island of Longevity.",
+          "link": "https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798443000000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "US launches military strike against Cuba to eliminate ‘significant’ drone and missile program, Trump says",
+      "pub": 1798442916000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "US launches military strike against Cuba to eliminate ‘significant’ drone and missile program, Trump says",
+          "deck": "The US has launched a military attack on Cuba after members of the Trump administration warned that the regime's days were numbered.",
+          "link": "https://nypost.com/2026/12/28/world-news/us-forces-launch-military-strike-against-cuba/",
+          "pub": 1798442916000,
           "src": "NYP",
           "srcFull": "New York Post",
           "lean": "lr"
@@ -21,26 +417,1583 @@
       ]
     },
     {
-      "title": "California rape survivor faces new chapter as predator resurfaces: ‘He tortured all of us’",
-      "pub": 1798420991000,
+      "title": "Trump Announces US Strike on Cuba, Third Nation Attacked This Year",
+      "pub": 1798442879000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Trump Announces US Strike on Cuba, Third Nation Attacked This Year",
+          "deck": "The attack on Cuba follows military action launched in Venezuela in January and Iran in February.",
+          "link": "https://www.newsweek.com/trump-announces-us-strike-on-cuba-12879084",
+          "pub": 1798442879000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "US strikes Cuba, destroys Havana naval shipyard, Trump says",
+      "pub": 1798442873000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "US strikes Cuba, destroys Havana naval shipyard, Trump says",
+          "deck": "The president says a \"much more powerful and severe attack\" will follow if Cuba makes any offensive moves against the US.",
+          "link": "https://www.newsnationnow.com/world/us-strikes-cuba-havana-naval-shipyard/",
+          "pub": 1798442873000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "U.S. launches military strike on Cuba",
+      "pub": 1798442665000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "U.S. launches military strike on Cuba",
+          "deck": "The United States has conducted a “precision” military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+          "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+          "pub": 1798442665000,
+          "src": "NBC",
+          "srcFull": "NBC News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+      "pub": 1798442606000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+          "deck": "Mountain regions of New York, Vermont and New Hampshire could get a foot of snow or more.",
+          "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+          "pub": 1798442606000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
+      "pub": 1798442450000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
+          "deck": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
+          "link": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss",
+          "pub": 1798442450000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "pub": 1798442127000,
+      "lean": "ct",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Japan executes man who stabbed 19 people in a care home",
+          "deck": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+          "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "pub": 1798442127000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+      "pub": 1798442118000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+          "deck": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+          "link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798442118000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "A Major Meteor Shower Opens 2027: The Night Sky This Week",
+      "pub": 1798441200000,
+      "lean": "ct",
+      "cat": "Technology",
+      "single": true,
+      "versions": [
+        {
+          "title": "A Major Meteor Shower Opens 2027: The Night Sky This Week",
+          "deck": "Here's exactly what's happening in the night sky this week, between Dec.",
+          "link": "https://www.forbes.com/sites/jamiecartereurope/2026/12/28/a-major-meteor-shower-opens-2027-the-night-sky-this-week/",
+          "pub": 1798441200000,
+          "src": "FORB",
+          "srcFull": "Forbes",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "\"These Men Have Completely Taken Over\": Afghan Gangs Accused Of Seizing London's Famous Portobello Market",
+      "pub": 1798441200000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "\"These Men Have Completely Taken Over\": Afghan Gangs Accused Of Seizing London's Famous Portobello Market",
+          "deck": "\"These Men Have Completely Taken Over\": Afghan Gangs Accused Of Seizing London's Famous Portobello Market Antiques dealers on London's Portobello Road say groups of men, mostly from Afghanistan, have taken over the famous street market, outbidding them for stalls to sell cheap watches.",
+          "link": "https://www.zerohedge.com/geopolitical/these-men-have-completely-taken-over-afghan-gangs-accused-seizing-londons-famous",
+          "pub": 1798441200000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+      "pub": 1798440929000,
       "lean": "lr",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "California rape survivor faces new chapter as predator resurfaces: ‘He tortured all of us’",
-          "deck": "Her efforts helped bring about the passage of SB 268, but the new law did nothing to change her attacker's sentence retroactively.",
-          "link": "https://nypost.com/2026/12/27/us-news/andrew-lusters-victim-tonja-balden-fought-to-keep-serial-rapist-behind-bars-after-he-drugged-and-raped-her/",
-          "pub": 1798420991000,
+          "title": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
+          "deck": "Austin Reaves was so sick over the last 48 hours that he hardly got out of bed.",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-flu-game-how-he-dropped-40-against-grizzlies/",
+          "pub": 1798440929000,
           "src": "NYP",
           "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Michelle Cottle’s Winners and Losers of 2026",
+      "pub": 1798440515000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Michelle Cottle’s Winners and Losers of 2026",
+          "deck": "Superlatives in a year full of drama.",
+          "link": "https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html",
+          "pub": 1798440515000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+      "pub": 1798440466000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+          "deck": "Singapore has become the first country to charge Megaspeed, the company at the center of a U.",
+          "link": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+          "pub": 1798440466000,
+          "src": "CBS",
+          "srcFull": "CBS News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Common medications could quietly trigger a stroke-causing heart condition, experts warn",
+      "pub": 1798440336000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Common medications could quietly trigger a stroke-causing heart condition, experts warn",
+          "deck": "A new study out of Taiwan of 10.",
+          "link": "https://nypost.com/2026/12/28/health/common-medications-could-quietly-trigger-a-stroke-causing-heart-condition-experts-warn/",
+          "pub": 1798440336000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+      "pub": 1798439995000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+          "deck": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday.",
+          "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+          "pub": 1798439995000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+      "pub": 1798439908000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+          "deck": "Megaspeed International faces two charges in Singapore after authorities allege it conspired to illegally transfer 576 Nvidia chip servers worth over $161M.",
+          "link": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
+          "pub": 1798439908000,
+          "src": "FoxB",
+          "srcFull": "Fox Business",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "pub": 1798439516000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "deck": "Megaspeed International, which is at the center of a U.",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "pub": 1798439516000,
+          "src": "NPR",
+          "srcFull": "NPR",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Your Smartphone Is About To Change: 7 Trends To Watch In 2027",
+      "pub": 1798439400000,
+      "lean": "ct",
+      "cat": "Technology",
+      "single": true,
+      "versions": [
+        {
+          "title": "Your Smartphone Is About To Change: 7 Trends To Watch In 2027",
+          "deck": "AI agents, foldable phones and satellite connectivity could reshape how we use smartphones in 2027.",
+          "link": "https://www.forbes.com/sites/bernardmarr/2026/12/28/your-smartphone-is-about-to-change-7-trends-to-watch-in-2027/",
+          "pub": 1798439400000,
+          "src": "FORB",
+          "srcFull": "Forbes",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+      "pub": 1798439214000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+          "deck": "A first look at what is dominating Monday's front page headlines.",
+          "link": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798439214000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+      "pub": 1798439108000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "deck": "Despite his illness, Austin Reaves had one of the gutsiest performances by a Laker this season.",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "pub": 1798439108000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+      "pub": 1798439071000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "deck": "Austin Reaves had a playful moment with one of Crypto.",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "pub": 1798439071000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Why I have travelled to India for endometriosis treatment",
+      "pub": 1798438832000,
+      "lean": "ct",
+      "cat": "Health",
+      "single": true,
+      "versions": [
+        {
+          "title": "Why I have travelled to India for endometriosis treatment",
+          "deck": "Yoganshi Bhatt is seeking private treatment at a hospital that specialises in women's health.",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798438832000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Pete DeBoer’s fourth-line lesson immeditely pays off for Islanders",
+      "pub": 1798438704000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Pete DeBoer’s fourth-line lesson immeditely pays off for Islanders",
+          "deck": "Islanders coach Pete DeBoer felt the Bruins fourth line made the difference in Saturday’s game, so he put his own back together Sunday.",
+          "link": "https://nypost.com/2026/12/28/sports/pete-deboers-fourth-line-lesson-immeditely-pays-off-for-islanders/",
+          "pub": 1798438704000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "NYC teacher accused of ‘inappropriate relationship’ with student — who later killed himself — now being investigated at new school",
+      "pub": 1798438694000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "NYC teacher accused of ‘inappropriate relationship’ with student — who later killed himself — now being investigated at new school",
+          "deck": "“The matters described in these reports are extremely serious.",
+          "link": "https://nypost.com/2026/12/28/us-news/nyc-teacher-accused-of-inappropriate-relationship-with-student-being-investigated-at-new-school/",
+          "pub": 1798438694000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Steph Curry hyperextends knee, won’t travel with Warriors in potential injury nightmare",
+      "pub": 1798438661000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Steph Curry hyperextends knee, won’t travel with Warriors in potential injury nightmare",
+          "deck": "The scariest sight the Warriors can imagine came to life again Sunday night.",
+          "link": "https://nypost.com/2026/12/28/sports/steph-curry-hyperextends-knee-in-potential-warriors-nightmare/",
+          "pub": 1798438661000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+      "pub": 1798438217000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+          "deck": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+          "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+          "pub": 1798438217000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+      "pub": 1798437721000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+          "deck": "The authorities detained one person but have not established a connection to the shooting, which happened in Northern California.",
+          "link": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+          "pub": 1798437721000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "What Mattered in National Security in 2026",
+      "pub": 1798437660000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "What Mattered in National Security in 2026",
+          "deck": "America started wars, deposed dictators, and rubbed elbows with autocrats this year.",
+          "link": "https://thedispatch.com/article/national-security-2026-year-in-review/",
+          "pub": 1798437660000,
+          "src": "DISP",
+          "srcFull": "The Dispatch",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+      "pub": 1798437601000,
+      "lean": "ll",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+          "deck": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+          "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+          "pub": 1798437601000,
+          "src": "CNBC",
+          "srcFull": "CNBC",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Can Gen Z Fall in Love?",
+      "pub": 1798437600000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Can Gen Z Fall in Love?",
+          "deck": "Don’t get married and have kids just to own the libs.",
+          "link": "https://thedispatch.com/article/gen-z-love-marriage/",
+          "pub": 1798437600000,
+          "src": "DISP",
+          "srcFull": "The Dispatch",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
+      "pub": 1798437600000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
+          "deck": "Harvard Dataverse And Nature.",
+          "link": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
+          "pub": 1798437600000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Alexis Lafreniere follows engagement to girlfriend with stellar night for Rangers",
+      "pub": 1798437498000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Alexis Lafreniere follows engagement to girlfriend with stellar night for Rangers",
+          "deck": "Alexis Lafrenière is on a heater in more ways than one.",
+          "link": "https://nypost.com/2026/12/28/sports/alexis-lafreniere-follows-engagement-to-girlfriend-with-stellar-night-for-rangers/",
+          "pub": 1798437498000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Jaguars hold off Cowboys to keep slim hope for playoff bye alive in Trevor Lawrence’s return",
+      "pub": 1798437249000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Jaguars hold off Cowboys to keep slim hope for playoff bye alive in Trevor Lawrence’s return",
+          "deck": "Dak Prescott threw three touchdown passes, including two to George Pickens, but had two interceptions in a fourth consecutive loss for the Cowboys.",
+          "link": "https://nypost.com/2026/12/28/sports/jaguars-hold-off-cowboys-to-keep-slim-hope-for-playoff-bye-alive/",
+          "pub": 1798437249000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "A Quest to Undo Extinction",
+      "pub": 1798436935000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "A Quest to Undo Extinction",
+          "deck": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+          "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+          "pub": 1798436935000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "6 hospitalized, 1 arrested after shooting at Sikh temple, sheriff's office says",
+      "pub": 1798436929000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "6 hospitalized, 1 arrested after shooting at Sikh temple, sheriff's office says",
+          "deck": "Hundreds of people were at the temple near Stockton when the shooting happened.",
+          "link": "https://www.newsnationnow.com/crime/sikh-temple-shooting-northern-california/",
+          "pub": 1798436929000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Megaspeed charged in Singapore over Nvidia AI chip servers",
+      "pub": 1798436750000,
+      "lean": "ct",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Megaspeed charged in Singapore over Nvidia AI chip servers",
+          "deck": "Singapore's senior minister said the country won't allow itself to be used as a conduit for circumventing foreign export controls.",
+          "link": "https://www.newsnationnow.com/business/tech/ap-singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+          "pub": 1798436750000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Young Nets desperately wanted to end Knicks’ depressing hold on rivalry ‘very badly’",
+      "pub": 1798436693000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Young Nets desperately wanted to end Knicks’ depressing hold on rivalry ‘very badly’",
+          "deck": "If one side never wins, is it even still a rivalry?",
+          "link": "https://nypost.com/2026/12/28/sports/young-nets-desperately-wanted-to-end-knicks-depressing-hold-on-rivalry/",
+          "pub": 1798436693000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Jets defense pitches rare shutout in dominance of Patriots",
+      "pub": 1798436379000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Jets defense pitches rare shutout in dominance of Patriots",
+          "deck": "The Patriots offense held the ball for just 17:51 to 42:09 for the Jets.",
+          "link": "https://nypost.com/2026/12/28/sports/jets-defense-pitches-rare-shutout-in-dominance-of-patriots/",
+          "pub": 1798436379000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "10 Tech Deals That Would Have Been Unthinkable Before 2026",
+      "pub": 1798435718000,
+      "lean": "ct",
+      "cat": "Technology",
+      "single": true,
+      "versions": [
+        {
+          "title": "10 Tech Deals That Would Have Been Unthinkable Before 2026",
+          "deck": "From Google hosting OpenAI models to Nvidia pursuing Hugging Face, explore 10 unexpected tech deals that changed the competitive dynamics of AI in 2026.",
+          "link": "https://www.forbes.com/sites/janakirammsv/2026/12/28/10-tech-deals-that-would-have-been-unthinkable-before-2026/",
+          "pub": 1798435718000,
+          "src": "FORB",
+          "srcFull": "Forbes",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "pub": 1798435521000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+          "deck": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+          "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+          "pub": 1798435521000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Judi Dench thought Clint Eastwood’s phone call was a prank and nearly hung up on him",
+      "pub": 1798435489000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Judi Dench thought Clint Eastwood’s phone call was a prank and nearly hung up on him",
+          "deck": "The Oscar-winning actress opens up about macular degeneration, Royal Ascot protocol and her Bond legacy in a new memoir.",
+          "link": "https://pagesix.com/2026/12/28/entertainment/judi-dench-thought-clint-eastwoods-phone-call-was-a-prank-and-nearly-hung-up-on-him/",
+          "pub": 1798435489000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Ex-CIA Officer Warns Cuba Is A Trap As Refueling Tankers Flood Florida",
+      "pub": 1798434900000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Ex-CIA Officer Warns Cuba Is A Trap As Refueling Tankers Flood Florida",
+          "deck": "Ex-CIA Officer Warns Cuba Is A Trap As Refueling Tankers Flood Florida Authored by Larry C.",
+          "link": "https://www.zerohedge.com/geopolitical/ex-cia-officer-warns-cuba-trap-refueling-tankers-flood-florida",
+          "pub": 1798434900000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Jason Garrett stumps for Mike Tomlin to coach Cowboys as they’re live on NBC — and got priceless response",
+      "pub": 1798434468000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Jason Garrett stumps for Mike Tomlin to coach Cowboys as they’re live on NBC — and got priceless response",
+          "deck": "One former Cowboys coach already has an idea of who he thinks the next one should be.",
+          "link": "https://nypost.com/2026/12/28/sports/jason-garrett-makes-pitch-for-mike-tomlin-to-coach-cowboys/",
+          "pub": 1798434468000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Digital Storage And Memory Projections For 2027, Part 1",
+      "pub": 1798434203000,
+      "lean": "ct",
+      "cat": "Technology",
+      "single": true,
+      "versions": [
+        {
+          "title": "Digital Storage And Memory Projections For 2027, Part 1",
+          "deck": "HDD shipping capacity and revenue are projected to be over 1.",
+          "link": "https://www.forbes.com/sites/tomcoughlin/2026/12/28/digital-storage-and-memory-projections-for-2027-part-1/",
+          "pub": 1798434203000,
+          "src": "FORB",
+          "srcFull": "Forbes",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Russia Frees Beach Soccer Star to Return to Brazil",
+      "pub": 1798434069000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Russia Frees Beach Soccer Star to Return to Brazil",
+          "deck": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.",
+          "link": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+          "pub": 1798434069000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+      "pub": 1798434068000,
+      "lean": "ll",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+          "deck": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
+          "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+          "pub": 1798434068000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Braelon Allen hits key milestone in style for Jets in ‘comeback year’",
+      "pub": 1798433957000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Braelon Allen hits key milestone in style for Jets in ‘comeback year’",
+          "deck": "Allen, in his third season, has taken the opportunity and run with it as a 245-pound bruiser who has No.",
+          "link": "https://nypost.com/2026/12/27/sports/braelon-allen-hits-1000-yard-milestone-for-jets-15-months-after-injury/",
+          "pub": 1798433957000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Tiger Woods makes TGL return with Vanessa, Kai Trump supporting him",
+      "pub": 1798433401000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Tiger Woods makes TGL return with Vanessa, Kai Trump supporting him",
+          "deck": "Tiger Woods was back playing in his TGL league and had his biggest supporters on hand.",
+          "link": "https://nypost.com/2026/12/27/sports/tiger-woods-makes-tgl-return-with-vanessa-kai-trump-on-hand-to-support-him/",
+          "pub": 1798433401000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Caught On Camera, Now Ruled Unconstitutional: ICE's Viral Seattle Jet Bridge Arrest",
+      "pub": 1798433100000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Caught On Camera, Now Ruled Unconstitutional: ICE's Viral Seattle Jet Bridge Arrest",
+          "deck": "Caught On Camera, Now Ruled Unconstitutional: ICE's Viral Seattle Jet Bridge Arrest Two federal judges have now ruled that ICE violated the constitutional rights of a Mexican father and daughter when masked agents took them off a jet bridge at Seattle-Tacoma International Airport.",
+          "link": "https://www.zerohedge.com/political/caught-camera-now-ruled-unconstitutional-ices-viral-seattle-jet-bridge-arrest",
+          "pub": 1798433100000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Putin says he has ‘a certain chemistry’ with Trump",
+      "pub": 1798432522000,
+      "lean": "ct",
+      "cat": "World",
+      "single": false,
+      "versions": [
+        {
+          "title": "Putin says he has ‘a certain chemistry’ with Trump",
+          "deck": "Vladimir Putin cited a personal 'chemistry' with Trump while discussing potential diplomatic progress with Ukraine.",
+          "link": "https://www.newsnationnow.com/world/russia-at-war/putin-says-he-has-a-certain-chemistry-with-trump/",
+          "pub": 1798432522000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        },
+        {
+          "title": "Putin says he has ‘a certain chemistry’ with Trump",
+          "deck": "Russian President Vladimir Putin said Sunday he wishes his \"joint work\" alongside President Trump will end up with \"positive expected results.",
+          "link": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
+          "pub": 1798380526000,
+          "src": "HILL",
+          "srcFull": "The Hill",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Kohberger's sister said family debated whether he did it, documentary says",
+      "pub": 1798432320000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Kohberger's sister said family debated whether he did it, documentary says",
+          "deck": "A Moscow police corporal recalls how Kohberger's sister reacted when she learned of his arrest.",
+          "link": "https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-sister-doubts-idaho-murders-doc/",
+          "pub": 1798432320000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+      "pub": 1798432196000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+          "deck": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+          "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+          "pub": 1798432196000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+      "pub": 1798431981000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+          "deck": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia.",
+          "link": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+          "pub": 1798431981000,
+          "src": "NBC",
+          "srcFull": "NBC News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Megaspeed Faces Criminal Charges in Nvidia Chip Scandal",
+      "pub": 1798431493000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Megaspeed Faces Criminal Charges in Nvidia Chip Scandal",
+          "deck": "Singapore has charged Megaspeed over alleged criminal proceeds as the Nvidia AI chip smuggling scandal deepens.",
+          "link": "https://www.newsweek.com/megaspeed-faces-criminal-charges-in-nvidia-chip-scandal-12878794",
+          "pub": 1798431493000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "6 shot in targeted attack at California Sikh temple, authorities say",
+      "pub": 1798431395000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "6 shot in targeted attack at California Sikh temple, authorities say",
+          "deck": "Six people were shot in what is believed to be a targeted attack at a Sikh temple in California’s San Joaquin Valley on Sunday, authorities said.",
+          "link": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700",
+          "pub": 1798431395000,
+          "src": "NBC",
+          "srcFull": "NBC News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Air Force study finds Iran war exposed US flaws against China",
+      "pub": 1798431345000,
+      "lean": "ct",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Air Force study finds Iran war exposed US flaws against China",
+          "deck": "US military underestimated Iran war munitions needs, raising concerns about America's readiness for a war with China.",
+          "link": "https://www.newsnationnow.com/us-news/military/air-force-finds-iran-war-china/",
+          "pub": 1798431345000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "2 passengers stabbed in ‘random act of violence’ on NJ Transit train",
+      "pub": 1798431335000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "2 passengers stabbed in ‘random act of violence’ on NJ Transit train",
+          "deck": "The attacker appeared “to be under the influence of illegal narcotics or suffering a mental health crisis” at the time of the attack, NJ Transit President and CEO Kris Kolluri said.",
+          "link": "https://nypost.com/2026/12/27/us-news/two-stabbed-in-random-act-of-violence-on-nj-transit-train/",
+          "pub": 1798431335000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Dearborn Christians Answer Mosque Loudspeakers With John 3:16 In Arabic, Pastor Told \"We Could Kill You\"",
+      "pub": 1798431300000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Dearborn Christians Answer Mosque Loudspeakers With John 3:16 In Arabic, Pastor Told \"We Could Kill You\"",
+          "deck": "Dearborn Christians Answer Mosque Loudspeakers With John 3:16 In Arabic, Pastor Told \"We Could Kill You\" Authored by Steve Watson via Modernity.",
+          "link": "https://www.zerohedge.com/political/dearborn-christians-answer-mosque-loudspeakers-john-316-arabic-pastor-told-we-could-kill",
+          "pub": 1798431300000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Knicks get huge boost with Landry Shamet return in win over Nets",
+      "pub": 1798431122000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Knicks get huge boost with Landry Shamet return in win over Nets",
+          "deck": "Shamet missed the previous four games with a calf strain, and the Knicks went winless, including defeats to the bottom-dwelling Wizards and Jazz.",
+          "link": "https://nypost.com/2026/12/27/sports/knicks-get-huge-boost-with-landry-shamet-return-in-win-over-nets/",
+          "pub": 1798431122000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Chiefs show that they’re still dangerous — and that the Super Bowl favorites are mortal",
+      "pub": 1798431111000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Chiefs show that they’re still dangerous — and that the Super Bowl favorites are mortal",
+          "deck": "The Kansas City Chiefs had endured a rough last two months of the season, but their momentum shifted with a win over the NFC-leading San Francisco 49ers on Sunday.",
+          "link": "https://www.nbcnews.com/sports/nfl/kansas-city-chiefs-san-francisco-49ers-nfl-results-patrick-mahomes-rcna616698",
+          "pub": 1798431111000,
+          "src": "NBC",
+          "srcFull": "NBC News",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Schumer and AOC join Democrats warning against Cuba action",
+      "pub": 1798431021000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Schumer and AOC join Democrats warning against Cuba action",
+          "deck": "Rep. Alexandria Ocasio-Cortez (D-NY) and Sen. Chuck Schumer (D-NY) joined a bipartisan group of lawmakers advising against military action in Cuba on Sunday. “Donald Trump has proven himself the president of war and chaos over and over again,” Schumer said Sunday night, one day after a chorus of lawmakers began warning the Trump administration against […]",
+          "link": "https://www.washingtonexaminer.com/news/world/4845187/schumer-aoc-join-democrats-warning-cuba-action/",
+          "pub": 1798431021000,
+          "src": "EXAM",
+          "srcFull": "Washington Examiner",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Today’s Wordle #2018 Hints, Clues And Answer For Monday, December 28",
+      "pub": 1798430704000,
+      "lean": "ct",
+      "cat": "Technology",
+      "single": true,
+      "versions": [
+        {
+          "title": "Today’s Wordle #2018 Hints, Clues And Answer For Monday, December 28",
+          "deck": "Looking for help with today's New York Times Wordle?",
+          "link": "https://www.forbes.com/sites/erikkain/2026/12/27/wordle-hints-clues-answer-monday-december-28/",
+          "pub": 1798430704000,
+          "src": "FORB",
+          "srcFull": "Forbes",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "pub": 1798430699000,
+      "lean": "ll",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "deck": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.",
+          "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+          "pub": 1798430699000,
+          "src": "CNBC",
+          "srcFull": "CNBC",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Heroes, zeros from Jets’ win over the Patriots: An unwelcome homecoming for Tommy DeVito",
+      "pub": 1798430475000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Heroes, zeros from Jets’ win over the Patriots: An unwelcome homecoming for Tommy DeVito",
+          "deck": "Heroes, zeros and the full blitz from the Jets’ 34-0 win over the Patriots on Sunday:",
+          "link": "https://nypost.com/2026/12/27/sports/heroes-zeros-from-jets-win-over-the-patriots-an-unwelcome-homecoming-for-tommy-devito/",
+          "pub": 1798430475000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "6 Hospitalized After Shooting at California Sikh Temple, One Detained",
+      "pub": 1798430434000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "6 Hospitalized After Shooting at California Sikh Temple, One Detained",
+          "deck": "Six people were hospitalized Sunday after a shooting at a French Camp, California, Sikh temple.",
+          "link": "https://www.newsweek.com/6-hospitalized-after-shooting-at-california-sikh-temple-one-arrested-12878965",
+          "pub": 1798430434000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Leavitt says Trump is ‘very mindful’ Americans don’t want prolonged military campaign",
+      "pub": 1798430200000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Leavitt says Trump is ‘very mindful’ Americans don’t want prolonged military campaign",
+          "deck": "Former White House press secretary Karoline Leavitt stated she believed President Trump is aware of the fact that Americans don't want to see a prolonged military campaign amid growing concern the U.",
+          "link": "https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/",
+          "pub": 1798430200000,
+          "src": "HILL",
+          "srcFull": "The Hill",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "pub": 1798429914000,
+      "lean": "ll",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "deck": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+          "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "pub": 1798429914000,
+          "src": "CNBC",
+          "srcFull": "CNBC",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Costco credit card holders have days left to claim rewards before deadline",
+      "pub": 1798429821000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Costco credit card holders have days left to claim rewards before deadline",
+          "deck": "Costco Anywhere Visa cardholders have until Dec.",
+          "link": "https://www.foxbusiness.com/lifestyle/costco-credit-card-holders-days-left-claim-rewards-deadline",
+          "pub": 1798429821000,
+          "src": "FoxB",
+          "srcFull": "Fox Business",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+      "pub": 1798429755000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+          "deck": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+          "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+          "pub": 1798429755000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Joe Biden epically failed on both illegal and legal immigration",
+      "pub": 1798429679000,
+      "lean": "lr",
+      "cat": "Opinion",
+      "single": true,
+      "versions": [
+        {
+          "title": "Joe Biden epically failed on both illegal and legal immigration",
+          "deck": "Epic fail on even legal migrants",
+          "link": "https://nypost.com/2026/12/27/opinion/joe-biden-epically-failed-on-both-illegal-and-legal-immigration/",
+          "pub": 1798429679000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI",
+      "pub": 1798429500000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI",
+          "deck": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI A bipartisan House bill would make sites where people share AI software, like Hugging Face and GitHub, collect your name, country, email and phone number before you download certain models from China, home of DeepSeek and Qwen, and log your IP address when you do.",
+          "link": "https://www.zerohedge.com/ai/no-anonymity-dystopian-bill-wants-your-name-phone-and-ip-address-if-you-download-chinese-ai",
+          "pub": 1798429500000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "pub": 1798429078000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "deck": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798429078000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "The Chiefs Ended an Impressive Christian McCaffrey Streak in 49ers Loss",
+      "pub": 1798429034000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "The Chiefs Ended an Impressive Christian McCaffrey Streak in 49ers Loss",
+          "deck": "The 49ers running back kept this streak alive during all his seasons in San Francisco until Sunday.",
+          "link": "https://www.newsweek.com/sports/nfl/the-chiefs-ended-an-impressive-christian-mccaffrey-streak-in-49ers-loss-12878932",
+          "pub": 1798429034000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Illinois man dies a year after contracting rare virus from tick bite",
+      "pub": 1798429006000,
+      "lean": "ct",
+      "cat": "Health",
+      "single": true,
+      "versions": [
+        {
+          "title": "Illinois man dies a year after contracting rare virus from tick bite",
+          "deck": "A 23-year-old Illinois man has died a year after contracting Powassan virus, a rare tick-borne illness.",
+          "link": "https://www.newsnationnow.com/health/man-dies-after-infected-tick-borne-illness/",
+          "pub": 1798429006000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+      "pub": 1798428895000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+          "deck": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.",
+          "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+          "pub": 1798428895000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "California’s maddening law spree for 2027: Booster seats for teens, more taxes and work ‘thought police’",
+      "pub": 1798428600000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "California’s maddening law spree for 2027: Booster seats for teens, more taxes and work ‘thought police’",
+          "deck": "Gavin Newsom signed more than 1,000 bills into law in his final year as governor, leaving Californians with a plethora of new rules to live by in 2027 — some more baffling than others.",
+          "link": "https://nypost.com/2026/12/27/us-news/california-laws-taking-effect-in-2027-under-gavin-newsom/",
+          "pub": 1798428600000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Humans really need to get busy — plummeting birth rates put race on path to extinction",
+      "pub": 1798428381000,
+      "lean": "lr",
+      "cat": "Opinion",
+      "single": true,
+      "versions": [
+        {
+          "title": "Humans really need to get busy — plummeting birth rates put race on path to extinction",
+          "deck": "South Korea saw its fertility rate crash to 0.",
+          "link": "https://nypost.com/2026/12/27/opinion/humans-really-need-to-get-busy-plummeting-birth-rates-put-race-on-path-to-extinction/",
+          "pub": 1798428381000,
+          "src": "NYP",
+          "srcFull": "New York Post",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Ex-Cowboys Coach Offers Jerry Jones Advice on Next Head Coach",
+      "pub": 1798428140000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Ex-Cowboys Coach Offers Jerry Jones Advice on Next Head Coach",
+          "deck": "Cowboys coach Brian Schottenheimer is in the hot seat as the NFL offseason approahches.",
+          "link": "https://www.newsweek.com/sports/nfl/ex-cowboys-coach-offers-jerry-jones-advice-on-next-head-coach-12878914",
+          "pub": 1798428140000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "\"We Have A Certain Chemistry\": Putin Refuses To Reveal Trump's Secret Whisper",
+      "pub": 1798427700000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "\"We Have A Certain Chemistry\": Putin Refuses To Reveal Trump's Secret Whisper",
+          "deck": "\"We Have A Certain Chemistry\": Putin Refuses To Reveal Trump's Secret Whisper Vladimir Putin says he trusts Donald Trump and that the two men share \"a certain chemistry,\" but he is not about to reveal what the president whispered in his ear when they met in China last month.",
+          "link": "https://www.zerohedge.com/geopolitical/we-have-certain-chemistry-putin-refuses-reveal-trumps-secret-whisper",
+          "pub": 1798427700000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Bad taste? Royal family receives backlash for joke Christmas gift exchange",
+      "pub": 1798427584000,
+      "lean": "ct",
+      "cat": "World",
+      "single": true,
+      "versions": [
+        {
+          "title": "Bad taste? Royal family receives backlash for joke Christmas gift exchange",
+          "deck": "The tradition, approved by the late has left some Britons uneasy as they struggle to afford expensive holiday gifts themselves.",
+          "link": "https://www.newsnationnow.com/world/royal-family-christmas-gift-tradition-reaction/",
+          "pub": 1798427584000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Colder air to return to UK this week with chances for snow",
+      "pub": 1798427573000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Colder air to return to UK this week with chances for snow",
+          "deck": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
+          "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798427573000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "pub": 1798427433000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "deck": "Student List candidate Radomir Saičić secured 83.",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "pub": 1798427433000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Whitmer: Navigating Trump 2.0 requires different ‘mindset and skills’",
+      "pub": 1798425902000,
+      "lean": "lr",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Whitmer: Navigating Trump 2.0 requires different ‘mindset and skills’",
+          "deck": "Gov. Gretchen Whitmer (D-MI) reflected on her relationship with President Donald Trump on Sunday, saying his first administration required a different kind of politics than the second. “He’s complicated,” Whitmer said when asked by CNN’s Dana Bash to offer her opinion on the president. “And like any woman in any workplace in America, we all […]",
+          "link": "https://www.washingtonexaminer.com/news/white-house/4845182/whitmer-trump-2-requires-different-mindset-skills-reflects-relationship/",
+          "pub": 1798425902000,
+          "src": "EXAM",
+          "srcFull": "Washington Examiner",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "\"Failed Nation\": Cuba Loses 70,000 Gallons Of Diesel As Neighbors Close Ranks With Trump",
+      "pub": 1798425900000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "\"Failed Nation\": Cuba Loses 70,000 Gallons Of Diesel As Neighbors Close Ranks With Trump",
+          "deck": "\"Failed Nation\": Cuba Loses 70,000 Gallons Of Diesel As Neighbors Close Ranks With Trump Authored by Troy Myers via The Epoch Times,The Dominican Republic seized more than 70,000 gallons of diesel from containers linked to a vessel bound for Cuba.",
+          "link": "https://www.zerohedge.com/geopolitical/failed-nation-cuba-loses-70000-gallons-diesel-neighbors-close-ranks-trump",
+          "pub": 1798425900000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
+          "lean": "lr"
+        }
+      ]
+    },
+    {
+      "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
+      "pub": 1798425804000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
+          "deck": "Sen. Bernie Sanders (I-Vt.) renewed his calls for Congress to pass an immediate AI guardrail regulation, stressing that lawmakers needed to meet the “urgency of the moment.” “Now, what I got to tell you, the good news is, in the House and the Senate, all over this country, people are aware that we're facing a...",
+          "link": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/",
+          "pub": 1798425804000,
+          "src": "HILL",
+          "srcFull": "The Hill",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+      "pub": 1798425378000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+          "deck": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+          "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+          "pub": 1798425378000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "pub": 1798424942000,
+      "lean": "ll",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+          "deck": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+          "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+          "pub": 1798424942000,
+          "src": "CNBC",
+          "srcFull": "CNBC",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "\"The War Machine In D.C. Definitely Wanted That\": Don Jr. Breaks With His Father On Iran",
+      "pub": 1798424100000,
+      "lean": "lr",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "\"The War Machine In D.C. Definitely Wanted That\": Don Jr. Breaks With His Father On Iran",
+          "deck": "\"The War Machine In D.",
+          "link": "https://www.zerohedge.com/political/war-machine-dc-definitely-wanted-don-jr-breaks-his-father-iran",
+          "pub": 1798424100000,
+          "src": "ZH",
+          "srcFull": "ZeroHedge",
           "lean": "lr"
         }
       ]
     },
     {
       "title": "Japan’s megabanks are betting billions on India’s credit boom",
-      "pub": 1798420943000,
+      "pub": 1798423314000,
       "lean": "ll",
       "cat": "Business",
       "single": true,
@@ -49,10 +2002,82 @@
           "title": "Japan’s megabanks are betting billions on India’s credit boom",
           "deck": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
           "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-          "pub": 1798420943000,
+          "pub": 1798423314000,
           "src": "CNBC",
           "srcFull": "CNBC",
           "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "pub": 1798423100000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+          "deck": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war.",
+          "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+          "pub": 1798423100000,
+          "src": "NYT",
+          "srcFull": "New York Times",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "pub": 1798422898000,
+      "lean": "ll",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+          "deck": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+          "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+          "pub": 1798422898000,
+          "src": "CNBC",
+          "srcFull": "CNBC",
+          "lean": "ll"
+        }
+      ]
+    },
+    {
+      "title": "Brock Purdy's NFL MVP Odds Plummet After 49ers' Loss to Chiefs",
+      "pub": 1798422365000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Brock Purdy's NFL MVP Odds Plummet After 49ers' Loss to Chiefs",
+          "deck": "The NFL MVP race tightened considerably after Brock Purdy and the 49ers suffered a loss to the Chiefs.",
+          "link": "https://www.newsweek.com/sports/nfl/brock-purdy-nfl-mvp-odds-plummet-after-49ers-loss-to-chiefs-12878832",
+          "pub": 1798422365000,
+          "src": "NWWK",
+          "srcFull": "Newsweek",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "AI cyberattacks raise fears of 'cybersecurity apocalypse' in 2027",
+      "pub": 1798421692000,
+      "lean": "ct",
+      "cat": "Business",
+      "single": true,
+      "versions": [
+        {
+          "title": "AI cyberattacks raise fears of 'cybersecurity apocalypse' in 2027",
+          "deck": "Could 2027 bring a cybersecurity apocalypse?",
+          "link": "https://www.newsnationnow.com/cybersecurity/cyberattacks-2027-concerns-jim-anderson/",
+          "pub": 1798421692000,
+          "src": "NWSN",
+          "srcFull": "NewsNation",
+          "lean": "ct"
         }
       ]
     },
@@ -75,20 +2100,20 @@
       ]
     },
     {
-      "title": "HGTV star Ben Napier says two habits help him maintain nearly 100-pound weight loss",
-      "pub": 1798420420000,
-      "lean": "lr",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "pub": 1798420422000,
+      "lean": "ct",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "HGTV star Ben Napier says two habits help him maintain nearly 100-pound weight loss",
-          "deck": "The HGTV 'Home Town' star says he eats one meal a day and uses a workout app to stay accountable",
-          "link": "https://nypost.com/2026/12/27/lifestyle/hgtv-star-ben-napier-says-two-habits-help-him-maintain-nearly-100-pound-weight-loss/",
-          "pub": 1798420420000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "deck": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+          "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "pub": 1798420422000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
         }
       ]
     },
@@ -174,6 +2199,24 @@
       ]
     },
     {
+      "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+      "pub": 1798419716000,
+      "lean": "ct",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+          "deck": "How much attention did you pay to what happened in the world over the last three months of 2026.",
+          "link": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
+          "pub": 1798419716000,
+          "src": "BBC",
+          "srcFull": "BBC News",
+          "lean": "ct"
+        }
+      ]
+    },
+    {
       "title": "Mamdani delivers mayhem — Amazon delivers jobs",
       "pub": 1798419600000,
       "lean": "lr",
@@ -210,60 +2253,6 @@
       ]
     },
     {
-      "title": "Giants are in NFC East drivers seat ahead of critical Lions matchup",
-      "pub": 1798419507000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Giants are in NFC East drivers seat ahead of critical Lions matchup",
-          "deck": "No clinching anything just yet for the Giants.",
-          "link": "https://nypost.com/2026/12/27/sports/giants-are-in-nfc-east-drivers-seat-but-commanders-have-hope/",
-          "pub": 1798419507000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Warriors head coach gets honest about Draymond Green’s role with team this season",
-      "pub": 1798419502000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Warriors head coach gets honest about Draymond Green’s role with team this season",
-          "deck": "Warriors head coach Steve Kerr didn’t hold back when he was asked about Draymond Green.",
-          "link": "https://nypost.com/2026/12/27/sports/warriors-steve-kerr-refuses-to-bench-draymond-green-despite-repeated-offers/",
-          "pub": 1798419502000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
-      "pub": 1798419197000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
-          "deck": "A first look at what is dominating Monday's front page headlines.",
-          "link": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
-          "pub": 1798419197000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Patriots Shutout Loss to Jets is Historically Bad in 3 Ways",
       "pub": 1798419182000,
       "lean": "ct",
@@ -278,24 +2267,6 @@
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "NYC driver, 24, fatally slams Land Rover into parked tractor-trailer: cops",
-      "pub": 1798419133000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "NYC driver, 24, fatally slams Land Rover into parked tractor-trailer: cops",
-          "deck": "The 24-year-old driver suffered severe trauma throughout his entire body and was pronounced dead at the scene, police said.",
-          "link": "https://nypost.com/2026/12/27/us-news/nyc-driver-24-fatally-slams-land-rover-into-parked-tractor-trailer-cops/",
-          "pub": 1798419133000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -319,7 +2290,7 @@
     },
     {
       "title": "Trump Says He Will Not Sign A.I. Chip Bill",
-      "pub": 1798418985000,
+      "pub": 1798418986000,
       "lean": "ll",
       "cat": "Politics",
       "single": true,
@@ -328,46 +2299,10 @@
           "title": "Trump Says He Will Not Sign A.I. Chip Bill",
           "deck": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.",
           "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
-          "pub": 1798418985000,
+          "pub": 1798418986000,
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
-      "pub": 1798418882000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
-          "deck": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970.",
-          "link": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
-          "pub": 1798418882000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "49ers get a painful reminder of what stands between them and a Super Bowl",
-      "pub": 1798418818000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "49ers get a painful reminder of what stands between them and a Super Bowl",
-          "deck": "The 49ers dropped to 13-2 with another loss to the Kansas City Chiefs.",
-          "link": "https://nypost.com/2026/12/27/sports/49ers-fall-to-chiefs-as-brock-purdy-struggles-in-20-9-loss/",
-          "pub": 1798418818000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -375,7 +2310,7 @@
       "title": "You don't need a receipt - your rights to return Christmas presents",
       "pub": 1798418730000,
       "lean": "ct",
-      "cat": "Business",
+      "cat": "Politics",
       "single": true,
       "versions": [
         {
@@ -408,24 +2343,6 @@
       ]
     },
     {
-      "title": "Josh Hart has faith in his Knicks future despite contract uncertainty",
-      "pub": 1798418565000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Josh Hart has faith in his Knicks future despite contract uncertainty",
-          "deck": "Karl-Anthony Towns’ contract extension doesn’t mean the Knicks suddenly opened up negotiations again with Josh Hart.",
-          "link": "https://nypost.com/2026/12/27/sports/josh-hart-has-faith-in-knicks-future-despite-contract-uncertainty/",
-          "pub": 1798418565000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "3 Suitors Revealed for Mariners Star Free Agent Randy Arozarena",
       "pub": 1798418473000,
       "lean": "ct",
@@ -440,24 +2357,6 @@
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
-      "pub": 1798418333000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
-          "deck": "Mountain regions of New York, Vermont and New Hampshire could get as much as a foot of snow or more.",
-          "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-          "pub": 1798418333000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
         }
       ]
     },
@@ -483,7 +2382,7 @@
       "title": "LA’s Nithya Raman faces a socialist civil war straight out of the history books",
       "pub": 1798418220000,
       "lean": "lr",
-      "cat": "Politics",
+      "cat": "Opinion",
       "single": true,
       "versions": [
         {
@@ -491,42 +2390,6 @@
           "deck": "California finally has a two-party system, but it does not include Republicans.",
           "link": "https://nypost.com/2026/12/27/opinion/las-nithya-raman-faces-a-historic-socialist-civil-war/",
           "pub": 1798418220000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Fernando Mendoza gives Raiders glimpse of brighter future in first home win",
-      "pub": 1798418017000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Fernando Mendoza gives Raiders glimpse of brighter future in first home win",
-          "deck": "Fernando Mendoza saved his first home victory for the Raiders’ final home game of the season.",
-          "link": "https://nypost.com/2026/12/27/sports/raiders-takeaways-fernando-mendoza-delivers-in-win-over-titans/",
-          "pub": 1798418017000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Christmas killer guns down 30-year-old, injures another and strikes 5 in crowd with car as he flees: sources",
-      "pub": 1798417941000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Christmas killer guns down 30-year-old, injures another and strikes 5 in crowd with car as he flees: sources",
-          "deck": "The bloody rampage occurred near a lounge on Christmas Day.",
-          "link": "https://nypost.com/2026/12/27/us-news/christmas-killer-fatally-shoots-one-injures-another-and-strikes-crowd-as-he-flees-sources/",
-          "pub": 1798417941000,
           "src": "NYP",
           "srcFull": "New York Post",
           "lean": "lr"
@@ -548,42 +2411,6 @@
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Taylor Swift appears to skip supporting husband Travis Kelce during Chiefs’ key win over 49ers",
-      "pub": 1798417717000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Taylor Swift appears to skip supporting husband Travis Kelce during Chiefs’ key win over 49ers",
-          "deck": "Taylor Swift appeared to miss the best game of the holiday weekend.",
-          "link": "https://nypost.com/2026/12/27/sports/taylor-swift-appears-to-skip-husband-travis-kelce-chiefs-win-over-49ers/",
-          "pub": 1798417717000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-      "pub": 1798417580000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-          "deck": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.",
-          "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
-          "pub": 1798417580000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
         }
       ]
     },
@@ -627,7 +2454,7 @@
       "title": "I put politics on the menu at our family dinner and got a brutal lesson in tolerance",
       "pub": 1798417420000,
       "lean": "lr",
-      "cat": "Politics",
+      "cat": "Opinion",
       "single": true,
       "versions": [
         {
@@ -678,24 +2505,6 @@
       ]
     },
     {
-      "title": "Lakers get more bad news on Luka Doncic as losing streak mounts",
-      "pub": 1798417302000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Lakers get more bad news on Luka Doncic as losing streak mounts",
-          "deck": "The change in Luka Doncic’s status for the Lakers' Sunday home game against the Grizzlies was the expected one.",
-          "link": "https://nypost.com/2026/12/27/sports/lakers-rule-out-luka-doncic-vs-grizzlies-with-quad-injury/",
-          "pub": 1798417302000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "pub": 1798417231000,
       "lean": "ct",
@@ -728,24 +2537,6 @@
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "49ers rookie slams helmet in frustration after friendly-fire injury scare",
-      "pub": 1798417077000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "49ers rookie slams helmet in frustration after friendly-fire injury scare",
-          "deck": "Rookie defensive end Romello Height took his helmet off and took a seat on the bench after entering the blue injury tent late in the fourth quarter.",
-          "link": "https://nypost.com/2026/12/27/sports/49ers-romello-height-suffers-apparent-knee-injury-vs-chiefs/",
-          "pub": 1798417077000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -840,24 +2631,6 @@
       ]
     },
     {
-      "title": "Russian soldier who defected to Ukraine reveals why Putin’s troops keep fighting despite heavy casualties",
-      "pub": 1798416586000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Russian soldier who defected to Ukraine reveals why Putin’s troops keep fighting despite heavy casualties",
-          "deck": "Dmitry Zaguzin secretly passed Russian military information to Ukraine before defecting to join the Freedom of Russia Legion",
-          "link": "https://nypost.com/2026/12/27/world-news/russian-soldier-who-defected-to-ukraine-reveals-why-putins-troops-keep-fighting-despite-heavy-casualties/",
-          "pub": 1798416586000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "3 Yankees Have Generated Trade Interest This Offseason",
       "pub": 1798416567000,
       "lean": "ct",
@@ -876,60 +2649,6 @@
       ]
     },
     {
-      "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-      "pub": 1798416525000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-          "deck": "Lawmakers have urged President Trump not to launch military action against Cuba amid a growing show of American military strength including a U.",
-          "link": "https://www.nbcnews.com/nightly-news/video/lawmakers-warn-trump-against-military-action-in-cuba-as-u-s-flexes-muscle-275929157711",
-          "pub": 1798416525000,
-          "src": "NBC",
-          "srcFull": "NBC News",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Jets takeaways, report card from NFL Week 16 win over Patriots",
-      "pub": 1798416459000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Jets takeaways, report card from NFL Week 16 win over Patriots",
-          "deck": "Takeaways from Sunday’s 34-0 Jets win over the Patriots.",
-          "link": "https://nypost.com/2026/12/27/sports/jets-takeaways-report-card-from-nfl-week-16-win-over-patriots/",
-          "pub": 1798416459000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Scott Disick and Kanye West’s names left off famed Kardashian-Jenner gingerbread house — but Tristan Thompson makes the cut",
-      "pub": 1798416384000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Scott Disick and Kanye West’s names left off famed Kardashian-Jenner gingerbread house — but Tristan Thompson makes the cut",
-          "deck": "Kendall Jenner's boyfriend, Jacob Elordi, also made the cut this year.",
-          "link": "https://pagesix.com/2026/12/27/celebrity-news/scott-disick-and-kanye-wests-names-left-off-famed-kardashian-jenner-gingerbread-house-but-tristan-thompson-makes-the-cut/",
-          "pub": 1798416384000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Falcons K Jake Moody Sets Team, NFL Records in Week 16 Contest",
       "pub": 1798416321000,
       "lean": "ct",
@@ -944,24 +2663,6 @@
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Jim Harbaugh gives blunt response to Chargers’ No. 1 dilemma",
-      "pub": 1798416263000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Jim Harbaugh gives blunt response to Chargers’ No. 1 dilemma",
-          "deck": "The Chargers and Dolphins squared off in a matchup filled with implications for the 2027 NFL Draft.",
-          "link": "https://nypost.com/2026/12/27/sports/jim-harbaugh-gives-blunt-response-to-chargers-no-1-pick-question/",
-          "pub": 1798416263000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
         }
       ]
     },
@@ -987,7 +2688,7 @@
       "title": "California’s coastline is crumbling while the state pours money into high-speed rail",
       "pub": 1798416127000,
       "lean": "lr",
-      "cat": "Politics",
+      "cat": "Opinion",
       "single": true,
       "versions": [
         {
@@ -1016,6 +2717,24 @@
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
+        }
+      ]
+    },
+    {
+      "title": "12/27/2026: Electric Shock; Human Towers",
+      "pub": 1798416000000,
+      "lean": "ll",
+      "cat": "Politics",
+      "single": true,
+      "versions": [
+        {
+          "title": "12/27/2026: Electric Shock; Human Towers",
+          "deck": "First, inside BYD: The Chinese EV company making cars you can't buy in America.",
+          "link": "https://www.cbsnews.com/video/60minutes-2026-12-27/",
+          "pub": 1798416000000,
+          "src": "CBS",
+          "srcFull": "CBS News",
+          "lean": "ll"
         }
       ]
     },
@@ -1056,24 +2775,6 @@
       ]
     },
     {
-      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-      "pub": 1798415697000,
-      "lean": "ll",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-          "deck": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-          "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-          "pub": 1798415697000,
-          "src": "CNBC",
-          "srcFull": "CNBC",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
       "title": "The ‘housing crisis’ isn’t what it seems — here’s what JD Vance gets wrong",
       "pub": 1798415555000,
       "lean": "lr",
@@ -1103,24 +2804,6 @@
           "deck": "Mike McCarthy benched Howard for rookie Drew Allar in the fourth quarter.",
           "link": "https://www.newsweek.com/sports/nfl/steelers-qb-will-howard-talks-about-being-benched-in-nfl-debut-12878380",
           "pub": 1798415408000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Steelers WR D.K. Metcalf Says ‘Culture’ Will Fix Team’s Offensive Woes",
-      "pub": 1798415277000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Steelers WR D.K. Metcalf Says ‘Culture’ Will Fix Team’s Offensive Woes",
-          "deck": "The wideout took direct aim at the team’s coaching staff and play calling abilities.",
-          "link": "https://www.newsweek.com/sports/nfl/steelers-wr-d-k-metcalf-says-culture-will-fix-teams-offensive-woes-12878509",
-          "pub": 1798415277000,
           "src": "NWWK",
           "srcFull": "Newsweek",
           "lean": "ct"
@@ -1218,20 +2901,20 @@
       ]
     },
     {
-      "title": "Browns HC Todd Monken Defends Shedeur Sanders After OT Loss to Ravens",
-      "pub": 1798414592000,
-      "lean": "ct",
+      "title": "12/27: CBS Weekend News",
+      "pub": 1798414200000,
+      "lean": "ll",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "Browns HC Todd Monken Defends Shedeur Sanders After OT Loss to Ravens",
-          "deck": "Browns head coach Todd Monken addressed Shedeur Sanders' performance following Cleveland's overtime loss to the Ravens.",
-          "link": "https://www.newsweek.com/sports/nfl/browns-hc-todd-monken-defends-shedeur-sanders-after-ot-loss-to-ravens-12878366",
-          "pub": 1798414592000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
+          "title": "12/27: CBS Weekend News",
+          "deck": "Big storms threaten holiday travel home; Cuba is in the crosshairs of the Trump administration.",
+          "link": "https://www.cbsnews.com/video/122726-cbs-weekend-news/",
+          "pub": 1798414200000,
+          "src": "CBS",
+          "srcFull": "CBS News",
+          "lean": "ll"
         }
       ]
     },
@@ -1250,42 +2933,6 @@
           "src": "NYP",
           "srcFull": "New York Post",
           "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Justin Herbert Sends Clear Message About Draft Order After Chargers Win",
-      "pub": 1798413963000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Justin Herbert Sends Clear Message About Draft Order After Chargers Win",
-          "deck": "The Los Angeles Chargers hurt their chances of receiving next year's No.",
-          "link": "https://www.newsweek.com/sports/nfl/justin-herbert-sends-clear-message-about-draft-order-after-chargers-win-12878409",
-          "pub": 1798413963000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Steelers Player Throws HC Mike McCarthy Under the Bus After Panthers Loss",
-      "pub": 1798413958000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Steelers Player Throws HC Mike McCarthy Under the Bus After Panthers Loss",
-          "deck": "A Steelers player's 'embarrassing' text has put even more heat on head coach Mike McCarthy after an ugly loss to the Panthers.",
-          "link": "https://www.newsweek.com/steelers-player-throws-hc-mike-mccarthy-under-the-bus-after-panthers-loss-12878548",
-          "pub": 1798413958000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
         }
       ]
     },
@@ -1326,24 +2973,6 @@
       ]
     },
     {
-      "title": "Inside the First 24 Hours After the Russia-Ukraine Ceasefire Ended",
-      "pub": 1798413352000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Inside the First 24 Hours After the Russia-Ukraine Ceasefire Ended",
-          "deck": "The next ceasefire between the two countries who have been at war since 2022 is set for December 31–January 2 for New Year's.",
-          "link": "https://www.newsweek.com/inside-the-first-24-hours-after-the-russia-ukraine-ceasefire-ended-12878281",
-          "pub": 1798413352000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Democrats, poised to control Congress, pledge to check Trump on Cuba",
       "pub": 1798413278000,
       "lean": "ll",
@@ -1362,42 +2991,6 @@
       ]
     },
     {
-      "title": "Ravens DL Calais Campbell Makes NFL History in Win Against Browns",
-      "pub": 1798413163000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Ravens DL Calais Campbell Makes NFL History in Win Against Browns",
-          "deck": "Baltimore Ravens DL Calais Campbell had a huge Sunday against the Cleveland Browns.",
-          "link": "https://www.newsweek.com/sports/nfl/ravens-dl-calais-campbell-makes-nfl-history-in-win-against-browns-12878355",
-          "pub": 1798413163000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Steelers’ T.J. Watt Vents After Dismal Week 16 Loss: ‘Have to Be Perfect’",
-      "pub": 1798412883000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Steelers’ T.J. Watt Vents After Dismal Week 16 Loss: ‘Have to Be Perfect’",
-          "deck": "While Watt had an excellent game on defense, he feels like he still can do more.",
-          "link": "https://www.newsweek.com/sports/nfl/steelers-t-j-watt-vents-after-dismal-week-16-loss-have-to-be-perfect-12878266",
-          "pub": 1798412883000,
-          "src": "NWWK",
-          "srcFull": "Newsweek",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "pub": 1798412752000,
       "lean": "ct",
@@ -1409,24 +3002,6 @@
           "deck": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
           "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
           "pub": 1798412752000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "pub": 1798412506000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-          "deck": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-          "pub": 1798412506000,
           "src": "BBC",
           "srcFull": "BBC News",
           "lean": "ct"
@@ -1466,24 +3041,6 @@
           "src": "CNBC",
           "srcFull": "CNBC",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "pub": 1798412266000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "deck": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "pub": 1798412266000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
         }
       ]
     },
@@ -1563,7 +3120,7 @@
       "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
       "pub": 1798411536000,
       "lean": "ll",
-      "cat": "Business",
+      "cat": "Politics",
       "single": true,
       "versions": [
         {
@@ -1704,24 +3261,6 @@
       ]
     },
     {
-      "title": "Woods wants to play majors in 2027 after 'long journey'",
-      "pub": 1798409519000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Woods wants to play majors in 2027 after 'long journey'",
-          "deck": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
-          "link": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss",
-          "pub": 1798409519000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Israel’s Eisenkot pledges ‘firm hand’ after third weekend of anti-government protests",
       "pub": 1798409249000,
       "lean": "lr",
@@ -1761,7 +3300,7 @@
       "title": "US northeast braces for another powerful winter storm",
       "pub": 1798409080000,
       "lean": "ct",
-      "cat": "Politics",
+      "cat": "Science",
       "single": true,
       "versions": [
         {
@@ -1776,14 +3315,14 @@
       ]
     },
     {
-      "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+      "title": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
       "pub": 1798409014000,
       "lean": "ll",
       "cat": "Politics",
       "single": true,
       "versions": [
         {
-          "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+          "title": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
           "deck": "President Donald Trump said Sunday that he would not sign a set of new sweeping chip export control measures in a rapid about-face, after having said that he planned to do so.",
           "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
           "pub": 1798409014000,
@@ -1920,24 +3459,6 @@
       ]
     },
     {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "pub": 1798408531000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "deck": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-          "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "pub": 1798408531000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
       "pub": 1798408493000,
       "lean": "lr",
@@ -2010,24 +3531,6 @@
       ]
     },
     {
-      "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
-      "pub": 1798407431000,
-      "lean": "ct",
-      "cat": "Health",
-      "single": true,
-      "versions": [
-        {
-          "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
-          "deck": "Children are missing out on movement skills that could affect their long-term health, experts say.",
-          "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
-          "pub": 1798407431000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
       "pub": 1798407360000,
       "lean": "ct",
@@ -2059,42 +3562,6 @@
           "pub": 1798407068000,
           "src": "NYP",
           "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Will Serbia’s New Government Take On Russia?",
-      "pub": 1798407021000,
-      "lean": "ll",
-      "cat": "World",
-      "single": true,
-      "versions": [
-        {
-          "title": "Will Serbia’s New Government Take On Russia?",
-          "deck": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order.",
-          "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-          "pub": 1798407021000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Trump Sees \"Chance To Free Cuba\" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests",
-      "pub": 1798407000000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Trump Sees \"Chance To Free Cuba\" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests",
-          "deck": "Trump Sees \"Chance To Free Cuba\" As US Military Buildup Escalates, FAA 'Constrains' FL Airspace, NGOs Prep Nationwide Protests Summary:Trump Tells Fox News \"We Have A Chance To Free Cuba\"FAA 'Constrains' Florida Airspace US Military Buildup Accelerates In South Florida/Cuba22 'Tanker' Refueling Planes SpottedNGOs Prep Nationwide Protests Over Cuba, Spotlighting DSA's Havana TiesTrump: \"We Have A Chance To Free Cuba\"Update (1540ET): President Trump told Fox News' Trey Yingst in a phone call lasti",
-          "link": "https://www.zerohedge.com/geopolitical/us-military-buildup-accelerates-ngos-prep-nationwide-protests-over-cuba-spotlighting",
-          "pub": 1798407000000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
           "lean": "lr"
         }
       ]
@@ -2172,24 +3639,6 @@
       ]
     },
     {
-      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "pub": 1798405897000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-          "deck": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-          "pub": 1798405897000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
       "pub": 1798405881000,
       "lean": "ct",
@@ -2203,24 +3652,6 @@
           "pub": 1798405881000,
           "src": "HILL",
           "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "pub": 1798405728000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "deck": "Student List candidate Radomir Saičić secured 83.",
-          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "pub": 1798405728000,
-          "src": "BBC",
-          "srcFull": "BBC News",
           "lean": "ct"
         }
       ]
@@ -2276,24 +3707,6 @@
           "src": "ZH",
           "srcFull": "ZeroHedge",
           "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-      "pub": 1798404534000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-          "deck": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war.",
-          "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-          "pub": 1798404534000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
         }
       ]
     },
@@ -2366,24 +3779,6 @@
           "src": "NYP",
           "srcFull": "New York Post",
           "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "A Quest to Undo Extinction",
-      "pub": 1798403468000,
-      "lean": "ll",
-      "cat": "World",
-      "single": true,
-      "versions": [
-        {
-          "title": "A Quest to Undo Extinction",
-          "deck": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
-          "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-          "pub": 1798403468000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
         }
       ]
     },
@@ -2622,42 +4017,6 @@
       ]
     },
     {
-      "title": "Trump To Pull Plug On Somali Remittances, Says Looted Welfare Billions End Up With \"Radical Jihadists\"",
-      "pub": 1798401600000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Trump To Pull Plug On Somali Remittances, Says Looted Welfare Billions End Up With \"Radical Jihadists\"",
-          "deck": "Trump To Pull Plug On Somali Remittances, Says Looted Welfare Billions End Up With \"Radical Jihadists\" President Trump said Sunday he will ban money transfers from the United States to Somalia, claiming that billions looted from American welfare programs are being sent there and landing with terrorists.",
-          "link": "https://www.zerohedge.com/political/trump-pull-plug-somali-remittances-says-looted-welfare-billions-end-radical-jihadists",
-          "pub": 1798401600000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Two police motorcyclists seriously injured in M40 crash",
-      "pub": 1798401312000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Two police motorcyclists seriously injured in M40 crash",
-          "deck": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-          "pub": 1798401312000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
       "title": "Zero sugar lawsuits over allulose top 100 as FDA weighs new advice",
       "pub": 1798401298000,
       "lean": "ct",
@@ -2730,24 +4089,6 @@
       ]
     },
     {
-      "title": "Nonprofits, Fraud and Citizen Journalists",
-      "pub": 1798400828000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Nonprofits, Fraud and Citizen Journalists",
-          "deck": "Zane & Varney, RCI Podcast",
-          "link": "https://www.realclearpolitics.com/the-media-free-press/links/nonprofits-fraud-and-citizen-journalists-2026-12-27",
-          "pub": 1798400828000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
       "pub": 1798400804000,
       "lean": "ll",
@@ -2766,204 +4107,6 @@
       ]
     },
     {
-      "title": "Fixing American Education, One Child at a Time",
-      "pub": 1798400770000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Fixing American Education, One Child at a Time",
-          "deck": "Nicholas Kristof, New York Times",
-          "link": "https://www.realclearpolitics.com/education/links/fixing-american-education-one-child-at-a-time-2026-12-27",
-          "pub": 1798400770000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Trump's Arch Would Be a 250-Foot Public Safety Disaster",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Trump's Arch Would Be a 250-Foot Public Safety Disaster",
-          "deck": "Robin Abcarian, LAT In a recent court filing, the president claims that if his monument is not built, people will die.",
-          "link": "https://www.realclearpolitics.com/north-america/links/trumps-arch-would-be-a-250-foot-public-safety-disaster-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Wes Moore Stabs Maryland Schoolkids in the Back",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Wes Moore Stabs Maryland Schoolkids in the Back",
-          "deck": "Bethany Mandel, New York Post Maryland’s children shouldn’t have to pay the price for Wes Moore’s political ambitions — but he’s turned away $1.",
-          "link": "https://www.realclearpolitics.com/education/links/wes-moore-stabs-maryland-schoolkids-in-the-back-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "The Case for Cracking Down on Repeat Young Offenders",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Case for Cracking Down on Repeat Young Offenders",
-          "deck": "Jeanine Pirro, FOX News Washington, D.",
-          "link": "https://www.realclearpolitics.com/crime/links/the-case-for-cracking-down-on-repeat-young-offenders-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Intelligence Bungles From Oswald to Comey and Brennan",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Intelligence Bungles From Oswald to Comey and Brennan",
-          "deck": "Holman Jenkins, WSJ How much information is classified for the sole purpose of concealing official incompetence?",
-          "link": "https://www.realclearpolitics.com/executive/links/intelligence-bungles-from-oswald-to-comey-and-brennan-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Is Gavin Newsom the Democrats’ Next Hope?",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Is Gavin Newsom the Democrats’ Next Hope?",
-          "deck": "Lauren Gambino, The Guardian The outgoing California governor says he’ll announce his 2028 plans in January, when his socially liberal agenda may be hurt by his record on housing",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/is-gavin-newsom-the-democrats-next-hope-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Dems Should Avoid a Return to Biden's De-Growth Agenda",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Dems Should Avoid a Return to Biden's De-Growth Agenda",
-          "deck": "Julian Epstein, NY Post Voters certainly understand that growth, not handouts, will solve America’s affordability woes.",
-          "link": "https://www.realclearpolitics.com/jobs-and-labor/links/dems-should-avoid-a-return-to-bidens-de-growth-agenda-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Dems Should Put $25 Minimum Wage on Trump Desk",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Dems Should Put $25 Minimum Wage on Trump Desk",
-          "deck": "Saru Jayaraman, The Nation The debate over raising the federal minimum wage is also a debate over which workers will be left behind.",
-          "link": "https://www.realclearpolitics.com/jobs-and-labor/links/dems-should-put-25-minimum-wage-on-trump-desk-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "What’s in the Democrats’ 'Affordability’ Agenda",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "What’s in the Democrats’ 'Affordability’ Agenda",
-          "deck": "Tim Carney, Washington Examiner Controlling Congress, Democrats will pass bills that emphasize \"affordability.",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/whats-in-the-democrats-affordability-agenda-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Hobbled at Home, Trump Focuses on Foreign Policy",
-      "pub": 1798400769000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Hobbled at Home, Trump Focuses on Foreign Policy",
-          "deck": "Doyle McManus, LA Times",
-          "link": "https://www.realclearpolitics.com/foreign-policy-national-security/links/hobbled-at-home-trump-focuses-on-foreign-policy-2026-12-27",
-          "pub": 1798400769000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "A Year in Mamdani's New York",
-      "pub": 1798400105000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "A Year in Mamdani's New York",
-          "deck": "Eric Lach, The New Yorker The Mayor has presided over a rent freeze, a Knicks championship, and a string of tragedies in the subways.",
-          "link": "https://www.realclearpolitics.com/local-elections/links/a-year-in-mamdanis-new-york-2026-12-27",
-          "pub": 1798400105000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
       "pub": 1798400061000,
       "lean": "ll",
@@ -2978,24 +4121,6 @@
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Tributes to men killed in Christmas Day house fire",
-      "pub": 1798399669000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Tributes to men killed in Christmas Day house fire",
-          "deck": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
-          "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
-          "pub": 1798399669000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
         }
       ]
     },
@@ -3057,7 +4182,7 @@
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "pub": 1798398986000,
       "lean": "ct",
-      "cat": "Politics",
+      "cat": "Business",
       "single": true,
       "versions": [
         {
@@ -3068,24 +4193,6 @@
           "src": "BBC",
           "srcFull": "BBC News",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Seven-Hour Highway Shutdown, 70 Injured After Pro-Netanyahu Protest Turns Into Riot",
-      "pub": 1798398600000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Seven-Hour Highway Shutdown, 70 Injured After Pro-Netanyahu Protest Turns Into Riot",
-          "deck": "Seven-Hour Highway Shutdown, 70 Injured After Pro-Netanyahu Protest Turns Into Riot Authored by Melanie Sun via The Epoch Times,Thousands of pro-Netanyahu protesters rallied in Israel on Saturday night as the former prime minister called for supporters to gather in Tel Aviv against the newly formed Eisenkot government.",
-          "link": "https://www.zerohedge.com/geopolitical/seven-hour-highway-shutdown-70-injured-after-pro-netanyahu-protest-turns-riot",
-          "pub": 1798398600000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
         }
       ]
     },
@@ -3158,24 +4265,6 @@
           "src": "WaPo",
           "srcFull": "Washington Post",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "The New Right wants Americans to make shoes by hand",
-      "pub": 1798398000000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "The New Right wants Americans to make shoes by hand",
-          "deck": "The last couple of years have been bewildering to traditional conservatives.",
-          "link": "https://www.washingtonexaminer.com/in_focus/4844351/new-right-shoes-by-hand/",
-          "pub": 1798398000000,
-          "src": "EXAM",
-          "srcFull": "Washington Examiner",
-          "lean": "lr"
         }
       ]
     },
@@ -3327,7 +4416,7 @@
       "title": "When Reading the New Testament Is an Act of Rebellion",
       "pub": 1798395308000,
       "lean": "ll",
-      "cat": "Politics",
+      "cat": "Opinion",
       "single": true,
       "versions": [
         {
@@ -3338,24 +4427,6 @@
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "China Escalates Rhetoric In Defense Of Cuba, Tells US To 'Stop Threatening' Or Face Blowback",
-      "pub": 1798395300000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "China Escalates Rhetoric In Defense Of Cuba, Tells US To 'Stop Threatening' Or Face Blowback",
-          "deck": "China Escalates Rhetoric In Defense Of Cuba, Tells US To 'Stop Threatening' Or Face Blowback China has on several occasions in recent months warned against Washington's ratcheting regime change rhetoric targetting Cuba.",
-          "link": "https://www.zerohedge.com/geopolitical/chinas-warnings-grow-louder-us-must-stop-threatening-cuba-or-face-consequences",
-          "pub": 1798395300000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
         }
       ]
     },
@@ -3392,24 +4463,6 @@
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt",
-      "pub": 1798394585000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt",
-          "deck": "When the lawyer for a woman subpoenaed in the DOJ investigation of Rep.",
-          "link": "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
-          "pub": 1798394585000,
-          "src": "EXAM",
-          "srcFull": "Washington Examiner",
-          "lean": "lr"
         }
       ]
     },
@@ -3612,24 +4665,6 @@
       ]
     },
     {
-      "title": "Sealed Records Expose Bizarre Web Of Springsteen-Named Companies Tied To Ilhan Omar's Husband",
-      "pub": 1798391700000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Sealed Records Expose Bizarre Web Of Springsteen-Named Companies Tied To Ilhan Omar's Husband",
-          "deck": "Sealed Records Expose Bizarre Web Of Springsteen-Named Companies Tied To Ilhan Omar's Husband These filings only deepen the federal and congressional scrutiny swirling around Omar and her husband, exposing a financial web that looks increasingly suspect.",
-          "link": "https://www.zerohedge.com/political/sealed-records-expose-bizarre-web-springsteen-named-companies-tied-ilhan-omars-husband",
-          "pub": 1798391700000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’",
       "pub": 1798391485000,
       "lean": "ct",
@@ -3651,7 +4686,7 @@
       "title": "Future of US military assistance to Israel in doubt with Trump threats",
       "pub": 1798390800000,
       "lean": "ct",
-      "cat": "Politics",
+      "cat": "World",
       "single": true,
       "versions": [
         {
@@ -3669,7 +4704,7 @@
       "title": "America needs help: Now’s the time to modernize our immigration system, bolster caregivers",
       "pub": 1798390800000,
       "lean": "ct",
-      "cat": "Politics",
+      "cat": "Opinion",
       "single": true,
       "versions": [
         {
@@ -3697,42 +4732,6 @@
           "pub": 1798390800000,
           "src": "NYP",
           "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Playing hooky: The lawmakers with the worst attendance records this Congress",
-      "pub": 1798390800000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Playing hooky: The lawmakers with the worst attendance records this Congress",
-          "deck": "They’re representing their constituents — just not always in person.",
-          "link": "https://www.washingtonexaminer.com/news/senate/4839777/lawmakers-worst-attendance-records-this-congress/",
-          "pub": 1798390800000,
-          "src": "EXAM",
-          "srcFull": "Washington Examiner",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "This Ivy League Faculty Is 33-To-1 Democrat, And It's \"Obviously No Accident\"",
-      "pub": 1798389900000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "This Ivy League Faculty Is 33-To-1 Democrat, And It's \"Obviously No Accident\"",
-          "deck": "This Ivy League Faculty Is 33-To-1 Democrat, And It's \"Obviously No Accident\" Authored by Jonathan Turley via JonathanTurley.",
-          "link": "https://www.zerohedge.com/political/ivy-league-faculty-33-1-democrat-and-its-obviously-no-accident",
-          "pub": 1798389900000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
           "lean": "lr"
         }
       ]
@@ -3846,24 +4845,6 @@
       ]
     },
     {
-      "title": "\"The Stink Of This Trump Administration\": Christie Torches Vance, Rubio As He Eyes 2028 From Dead Last",
-      "pub": 1798388100000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "\"The Stink Of This Trump Administration\": Christie Torches Vance, Rubio As He Eyes 2028 From Dead Last",
-          "deck": "\"The Stink Of This Trump Administration\": Christie Torches Vance, Rubio As He Eyes 2028 From Dead Last Chris Christie is weighing a third run for president, and he has started by going after the two Republicans at the top of the 2028 polls.",
-          "link": "https://www.zerohedge.com/political/stink-trump-administration-christie-torches-vance-rubio-he-eyes-2028-dead-last",
-          "pub": 1798388100000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Historic Paris BHV department store closes after 170 years",
       "pub": 1798387779000,
       "lean": "ct",
@@ -3883,7 +4864,7 @@
     },
     {
       "title": "Beyond Efficiency, Finding What Really Matters",
-      "pub": 1798387204000,
+      "pub": 1798387205000,
       "lean": "ll",
       "cat": "Opinion",
       "single": true,
@@ -3892,7 +4873,7 @@
           "title": "Beyond Efficiency, Finding What Really Matters",
           "deck": "Readers praise the joys of the less efficient aspects of daily life.",
           "link": "https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html",
-          "pub": 1798387204000,
+          "pub": 1798387205000,
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
@@ -3950,24 +4931,6 @@
           "src": "BBC",
           "srcFull": "BBC News",
           "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own",
-      "pub": 1798386300000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own",
-          "deck": "1,200 Rogue AI Agents, 70,000 Messages, One Hack: The Year Machines Started Attacking On Their Own Authored by Jose Antonio Lanz via Decrypt,The Year In AI Security 2026: The Machines Start Hacking On Their OwnAI models uncovered hundreds of vulnerabilities in widely used software, including Firefox, Linux, and cryptocurrency protocols.",
-          "link": "https://www.zerohedge.com/ai/1200-rogue-ai-agents-70000-messages-one-hack-year-machines-started-attacking-their-own",
-          "pub": 1798386300000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
         }
       ]
     },
@@ -4058,42 +5021,6 @@
           "src": "NYT",
           "srcFull": "New York Times",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Officials Said \"They're Safe Now\" After 500-Foot Garbage Geyser... Then 55% Of Surveyed Neighbors Reported Breathing Problems",
-      "pub": 1798384500000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Officials Said \"They're Safe Now\" After 500-Foot Garbage Geyser... Then 55% Of Surveyed Neighbors Reported Breathing Problems",
-          "deck": "Officials Said \"They're Safe Now\" After 500-Foot Garbage Geyser.",
-          "link": "https://www.zerohedge.com/political/theyre-safe-now-500-foot-garbage-geyser-becomes-emergency-newsom-refused-declare",
-          "pub": 1798384500000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Man charged with murder of teen stabbed in Eltham",
-      "pub": 1798384450000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Man charged with murder of teen stabbed in Eltham",
-          "deck": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
-          "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
-          "pub": 1798384450000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
         }
       ]
     },
@@ -4202,24 +5129,6 @@
           "src": "NBC",
           "srcFull": "NBC News",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "\"Shocks And Chaos\": Beijing Vows To Hit Back At Trump's Chip Bill. Here Are 4 Ways It Could, And How It Could Get Really Ugly",
-      "pub": 1798382700000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "\"Shocks And Chaos\": Beijing Vows To Hit Back At Trump's Chip Bill. Here Are 4 Ways It Could, And How It Could Get Really Ugly",
-          "deck": "\"Shocks And Chaos\": Beijing Vows To Hit Back At Trump's Chip Bill.",
-          "link": "https://www.zerohedge.com/markets/shocks-and-chaos-beijing-vows-hit-back-trumps-chip-bill-here-are-4-ways-it-could-and-how-it",
-          "pub": 1798382700000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
         }
       ]
     },
@@ -4458,24 +5367,6 @@
       ]
     },
     {
-      "title": "They Will Force Us To Get New “Post-Quantum” Global IDs",
-      "pub": 1798380900000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "They Will Force Us To Get New “Post-Quantum” Global IDs",
-          "deck": "They Will Force Us To Get New “Post-Quantum” Global IDs Submitted by QTR's Fringe FinanceMark my words.",
-          "link": "https://www.zerohedge.com/markets/they-will-force-us-get-new-post-quantum-global-ids",
-          "pub": 1798380900000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
       "title": "Lawmakers Urge Trump to Not Launch Military Action in Cuba",
       "pub": 1798380589000,
       "lean": "ll",
@@ -4490,24 +5381,6 @@
           "src": "NBC",
           "srcFull": "NBC News",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Putin says he has ‘a certain chemistry’ with Trump",
-      "pub": 1798380526000,
-      "lean": "ct",
-      "cat": "World",
-      "single": true,
-      "versions": [
-        {
-          "title": "Putin says he has ‘a certain chemistry’ with Trump",
-          "deck": "Russian President Vladimir Putin said Sunday he wishes his \"joint work\" alongside President Trump will end up with \"positive expected results.",
-          "link": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
-          "pub": 1798380526000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
         }
       ]
     },
@@ -4544,888 +5417,6 @@
           "src": "CBS",
           "srcFull": "CBS News",
           "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’",
-      "pub": 1798380000000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’",
-          "deck": "“A war of aggression is not the answer,” the House minority leader said, as lawmakers from both parties warned they wouldn’t support a preemptive attack.",
-          "link": "https://www.washingtonpost.com/politics/2026/12/27/jeffries-joins-lawmakers-urging-trump-against-military-action-cuba/",
-          "pub": 1798380000000,
-          "src": "WaPo",
-          "srcFull": "Washington Post",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "The year in space: 2026 was an eventful one",
-      "pub": 1798380000000,
-      "lean": "ct",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "The year in space: 2026 was an eventful one",
-          "deck": "Among the top stories for the year that was, there is one from NASA space exploration, one from the commercial space sector, and one from space science.",
-          "link": "https://thehill.com/opinion/technology/6299360-artemis-ii-moon-mission-success/",
-          "pub": 1798380000000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "2026 In 20 Crazy Market Stats That Never Happened Before",
-      "pub": 1798380000000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "2026 In 20 Crazy Market Stats That Never Happened Before",
-          "deck": "2026 In 20 Crazy Market Stats That Never Happened Before Pull up a one-year chart of the S&P 500 on New Year's Eve and 2026 will look like a year in which not much happened.",
-          "link": "https://www.zerohedge.com/markets/2026-20-crazy-market-stats-never-happened",
-          "pub": 1798380000000,
-          "src": "ZH",
-          "srcFull": "ZeroHedge",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Notable People Who Died in 2026",
-      "pub": 1798379781000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Notable People Who Died in 2026",
-          "deck": "Cleary, et al.",
-          "link": "https://www.realclearpolitics.com/cultural-issues/links/notable-people-who-died-in-2026-2026-12-27",
-          "pub": 1798379781000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Harsh Winters Make Battery Storage A Must And China Makes Most Of Them",
-      "pub": 1798379128000,
-      "lean": "ct",
-      "cat": "Technology",
-      "single": true,
-      "versions": [
-        {
-          "title": "Harsh Winters Make Battery Storage A Must And China Makes Most Of Them",
-          "deck": "Winter peaks now hit before sunrise, making grid batteries critical.",
-          "link": "https://www.forbes.com/sites/kensilverstein/2026/12/27/harsh-winters-make-battery-storage-a-must-and-china-makes-most-of-them/",
-          "pub": 1798379128000,
-          "src": "FORB",
-          "srcFull": "Forbes",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Iran says nuclear work will continue 'stronger than before'",
-      "pub": 1798378976000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Iran says nuclear work will continue 'stronger than before'",
-          "deck": "Tehran has not reduced the pace or scale of its nuclear activities, according to Iran's head of the Atomic Energy Organization.",
-          "link": "https://www.newsnationnow.com/world/iran-war-nuclear/",
-          "pub": 1798378976000,
-          "src": "NWSN",
-          "srcFull": "NewsNation",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "pub": 1798378926000,
-      "lean": "ll",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-          "deck": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-          "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-          "pub": 1798378926000,
-          "src": "CNBC",
-          "srcFull": "CNBC",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "In Yemen, an Ancient Port City Girds for War",
-      "pub": 1798378515000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "In Yemen, an Ancient Port City Girds for War",
-          "deck": "Aden has long been prized by empires and traders.",
-          "link": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-          "pub": 1798378515000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "pub": 1798378478000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "deck": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-          "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-          "pub": 1798378478000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-      "pub": 1798377920000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-          "deck": "X-Labs offers researchers jackpot awards for extremely ambitious ideas.",
-          "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-          "pub": 1798377920000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Netflix Cancels Two Big Shows To Ring In 2027",
-      "pub": 1798377898000,
-      "lean": "ct",
-      "cat": "Technology",
-      "single": true,
-      "versions": [
-        {
-          "title": "Netflix Cancels Two Big Shows To Ring In 2027",
-          "deck": "Netflix has cancelled two bigger shows at the end of 2026, which will not be returning for a second and fourth season, respectively.",
-          "link": "https://www.forbes.com/sites/paultassi/2026/12/27/netflix-surprise-cancels-two-big-shows-to-ring-in-2027/",
-          "pub": 1798377898000,
-          "src": "FORB",
-          "srcFull": "Forbes",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "GLP-1s are changing Americans' eating habits",
-      "pub": 1798377373000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "GLP-1s are changing Americans' eating habits",
-          "deck": "An estimated 40 million Americans take GLP-1 drugs like Ozempic and Wegovy.",
-          "link": "https://www.newsnationnow.com/health/glp1-restaurant-portions/",
-          "pub": 1798377373000,
-          "src": "NWSN",
-          "srcFull": "NewsNation",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-      "pub": 1798377229000,
-      "lean": "ct",
-      "cat": "World",
-      "single": true,
-      "versions": [
-        {
-          "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-          "deck": "Russian strikes in Ukraine killed 10 people, with Poland and Moldova also reporting incursions from drones possibly from Moscow.",
-          "link": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
-          "pub": 1798377229000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Don't execute the filibuster: Put it on probation instead",
-      "pub": 1798376400000,
-      "lean": "ct",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "Don't execute the filibuster: Put it on probation instead",
-          "deck": "Instead of simply ending the filibuster, Democrats should use the first 100 days of the new Congress to test the possibilities for bipartisanship.",
-          "link": "https://thehill.com/opinion/congress-blog/6299761-senate-filibuster-reform-strategy/",
-          "pub": 1798376400000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Sex, murder and madness: Why ‘I, Claudius’ remains the ultimate tale of ancient Rome",
-      "pub": 1798376400000,
-      "lean": "lr",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "Sex, murder and madness: Why ‘I, Claudius’ remains the ultimate tale of ancient Rome",
-          "deck": "When in Rome.",
-          "link": "https://nypost.com/2026/12/27/opinion/sex-murder-and-madness-why-i-claudius-remains-the-ultimate-tale-of-ancient-rome/",
-          "pub": 1798376400000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
-      "pub": 1798376096000,
-      "lean": "ct",
-      "cat": "World",
-      "single": true,
-      "versions": [
-        {
-          "title": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
-          "deck": "Tensions continue to rise between the United States and Cuba with numerous indications that both sides are preparing for a confrontation.",
-          "link": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
-          "pub": 1798376096000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "For Dems, a Fresh Opening and Early Dilemma on Immigration",
-      "pub": 1798375111000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "For Dems, a Fresh Opening and Early Dilemma on Immigration",
-          "deck": "Levine, et al, WSJ",
-          "link": "https://www.realclearpolitics.com/immigration/links/for-dems-a-fresh-opening---early-dilemma---on-immigration-2026-12-27",
-          "pub": 1798375111000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Vance's Poll Numbers Stronger Than They Look",
-      "pub": 1798375054000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Vance's Poll Numbers Stronger Than They Look",
-          "deck": "James Johnson, Wall Street Journal",
-          "link": "https://www.realclearpolitics.com/uncategorized/links/vances-poll-numbers-are-stronger-than-they-look-2026-12-27",
-          "pub": 1798375054000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Washington’s Crossing Saved the Revolution",
-      "pub": 1798375028000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Washington’s Crossing Saved the Revolution",
-          "deck": "Richard Miniter, Wall Street Journal",
-          "link": "https://www.realclearpolitics.com/north-america/links/washingtons-crossing-saved-the-revolution-2026-12-27",
-          "pub": 1798375028000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Democrats' Craven Court Schemes Reveal a Lot",
-      "pub": 1798375028000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Democrats' Craven Court Schemes Reveal a Lot",
-          "deck": "Josh Hammer, New York Post It’s the most flagrantly unconstitutional piece of legislation any Congresscritter has devised in recent memory — and it reveals a great deal about the Democrats’.",
-          "link": "https://www.realclearpolitics.com/supreme-court/links/democrats-craven-court-schemes-reveal-a-lot-2026-12-27",
-          "pub": 1798375028000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "After 36 Years, It’s Lame-Duck Time For the Boomers",
-      "pub": 1798375028000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "After 36 Years, It’s Lame-Duck Time For the Boomers",
-          "deck": "Wolf & Rigdon, CNN",
-          "link": "https://www.realclearpolitics.com/presidential/links/after-36-years-its-lame-duck-time-for-the-boomers-2026-12-27",
-          "pub": 1798375028000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "The Folly of Taxing AI Tokens",
-      "pub": 1798375028000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Folly of Taxing AI Tokens",
-          "deck": "Washington Post",
-          "link": "https://www.realclearpolitics.com/technology/links/the-folly-of-taxing-ai-tokens-2026-12-27",
-          "pub": 1798375028000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "California’s Medicare for All Harbinger",
-      "pub": 1798375028000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "California’s Medicare for All Harbinger",
-          "deck": "Wall Street Journal",
-          "link": "https://www.realclearpolitics.com/health-care/links/californias-medicare-for-all-harbinger-2026-12-27",
-          "pub": 1798375028000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Trump Wants an Easy Win. Cubans Are Likely To Lose Either Way",
-      "pub": 1798375028000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Trump Wants an Easy Win. Cubans Are Likely To Lose Either Way",
-          "deck": "The Guardian Editorial: The president longs for a distraction from political difficulties.",
-          "link": "https://www.realclearpolitics.com/caribbean/links/trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way-2026-12-27",
-          "pub": 1798375028000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Dems Move To Wreck Democracy Even Before Taking Over Congress",
-      "pub": 1798375028000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": false,
-      "versions": [
-        {
-          "title": "Dems Move To Wreck Democracy Even Before Taking Over Congress",
-          "deck": "NY Post Michigan Senator Elissa Slotkin introduced the Reform the Court Act to impose term and age limits on Supreme Court justices.",
-          "link": "https://www.realclearpolitics.com/democratic-party/links/dems-move-to-wreck-democracy-even-before-taking-over-congress-2026-12-27",
-          "pub": 1798375028000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        },
-        {
-          "title": "Dems move to wreck democracy even before taking over Congress",
-          "deck": "Michigan Senator Elissa Slotkin introduced the Reform the Court Act to impose term and age limits on Supreme Court justices.",
-          "link": "https://nypost.com/2026/12/26/opinion/dems-move-to-wreck-democracy-even-before-taking-over-congress/",
-          "pub": 1798303992000,
-          "src": "NYP",
-          "srcFull": "New York Post",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "2027 Could Be the Year America Falls Apart",
-      "pub": 1798375013000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": false,
-      "versions": [
-        {
-          "title": "2027 Could Be the Year America Falls Apart",
-          "deck": "John Mac Ghlionn, The Hill",
-          "link": "https://www.realclearpolitics.com/north-america/links/2027-could-be-the-year-america-falls-apart-2026-12-27",
-          "pub": 1798375013000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        },
-        {
-          "title": "2027 could be the year America falls apart",
-          "deck": "Experts and influential figures warn that advanced AI-driven cyberattacks could cause widespread disruption to essential services, including banking and government systems, throughout 2027.",
-          "link": "https://thehill.com/opinion/technology/6301644-ai-cyberattack-threat-2027/",
-          "pub": 1798308000000,
-          "src": "HILL",
-          "srcFull": "The Hill",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Democrats Have a Jacky Liang Problem",
-      "pub": 1798374969000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Democrats Have a Jacky Liang Problem",
-          "deck": "Elizabeth Stauffer, Washington Examiner Jacky Liang's subway killing exposed New York's soft-on-crime policies, and Democrats can't make the outrage go away.",
-          "link": "https://www.realclearpolitics.com/crime/links/democrats-have-a-jacky-liang-problem-2026-12-27",
-          "pub": 1798374969000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "To See How Socialism Fails, Go To South America",
-      "pub": 1798374969000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "To See How Socialism Fails, Go To South America",
-          "deck": "Daniel Hannan, The Telegraph Poverty is a choice.",
-          "link": "https://www.realclearpolitics.com/south-and-central-america/links/to-see-how-socialism-fails-go-to-south-america-2026-12-27",
-          "pub": 1798374969000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "The Truth About Derek Chauvin",
-      "pub": 1798374969000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Truth About Derek Chauvin",
-          "deck": "Scott Greer, The American Conservative A new book documents how the Minneapolis cop was denied justice.",
-          "link": "https://www.realclearpolitics.com/crime/links/the-truth-about-derek-chauvin-2026-12-27",
-          "pub": 1798374969000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "A Year of Extraordinary ICE Resistance in Minneapolis",
-      "pub": 1798374969000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "A Year of Extraordinary ICE Resistance in Minneapolis",
-          "deck": "Melissa Gira Grant, TNR",
-          "link": "https://www.realclearpolitics.com/immigration/links/a-year-of-extraordinary-ice-resistance-in-minneapolis-2026-12-27",
-          "pub": 1798374969000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "What George Washington Understood That We’ve Forgotten",
-      "pub": 1798374912000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "What George Washington Understood That We’ve Forgotten",
-          "deck": "Shmuel Klatzkin, TAS",
-          "link": "https://www.realclearpolitics.com/uncategorized/links/what-george-washington-understood-that-weve-forgotten-2026-12-27",
-          "pub": 1798374912000,
-          "src": "RCP",
-          "srcFull": "RealClear Politics",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "Life is an unskippable cutscene",
-      "pub": 1798374600000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "Life is an unskippable cutscene",
-          "deck": "\"Grand Theft Auto VI\" isn't the only place with mandatory pauses.",
-          "link": "https://www.washingtonpost.com/opinions/2026/12/27/life-is-an-unskippable-cutscene/",
-          "pub": 1798374600000,
-          "src": "WaPo",
-          "srcFull": "Washington Post",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "The unfinished business of deinstitutionalization",
-      "pub": 1798373700000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "The unfinished business of deinstitutionalization",
-          "deck": "The promise of a more humane policy seems to be falling short.",
-          "link": "https://www.washingtonpost.com/opinions/2026/12/27/unfinished-business-deinstitutionalization/",
-          "pub": 1798373700000,
-          "src": "WaPo",
-          "srcFull": "Washington Post",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "pub": 1798372872000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-          "deck": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-          "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "pub": 1798372872000,
-          "src": "BBC",
-          "srcFull": "BBC News",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "5 Unexpected Ways Nationalism Made Your Life Worse This Year",
-      "pub": 1798372844000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "5 Unexpected Ways Nationalism Made Your Life Worse This Year",
-          "deck": "The government has used alleged foreign threats to ban everyday goods, impose hidden taxes, and scare away tourism.",
-          "link": "https://reason.com/2026/12/27/5-unexpected-ways-nationalism-made-your-life-worse-this-year/",
-          "pub": 1798372844000,
-          "src": "REAS",
-          "srcFull": "Reason",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Today in Supreme Court History: December 27, 1771",
-      "pub": 1798372824000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Today in Supreme Court History: December 27, 1771",
-          "deck": "12/27/1771: Justice William Johnson's birthday.",
-          "link": "https://reason.com/volokh/2026/12/27/today-in-supreme-court-history-december-27-1771-9/",
-          "pub": 1798372824000,
-          "src": "REAS",
-          "srcFull": "Reason",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "CEO SUNDAY: How a New Year’s Day hot tub conversation convinced Steven Galanis to quit his job and build Cameo",
-      "pub": 1798372820000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "CEO SUNDAY: How a New Year’s Day hot tub conversation convinced Steven Galanis to quit his job and build Cameo",
-          "deck": "Cameo CEO Steven Galanis explains why shoppers are turning to personalized videos for holiday gifts and lays out the company's 2027 growth plans.",
-          "link": "https://www.foxbusiness.com/business-leaders/ceo-sunday-how-new-years-day-hot-tub-conversation-convinced-steven-galanis-quit-his-job-build-cameo",
-          "pub": 1798372820000,
-          "src": "FoxB",
-          "srcFull": "Fox Business",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "From cocktail waitress to billionaire's broker: Inside the Miami sanctuary of luxury real estate's top closer",
-      "pub": 1798372807000,
-      "lean": "lr",
-      "cat": "Business",
-      "single": true,
-      "versions": [
-        {
-          "title": "From cocktail waitress to billionaire's broker: Inside the Miami sanctuary of luxury real estate's top closer",
-          "deck": "Step inside the Venetian Islands home of Dina Goldentayer for a look at the late-night calls and viral moments behind nearly $5B in sales.",
-          "link": "https://www.foxbusiness.com/real-estate/from-cocktail-waitress-billionaires-broker-inside-miami-sanctuary-luxury-real-estates-top-closer",
-          "pub": 1798372807000,
-          "src": "FoxB",
-          "srcFull": "Fox Business",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "What My Anorexia Told Me",
-      "pub": 1798372806000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "What My Anorexia Told Me",
-          "deck": "Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.",
-          "link": "https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html",
-          "pub": 1798372806000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "The Good-Friction Theory of Why A.I. Makes Your Life More Annoying",
-      "pub": 1798372806000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "The Good-Friction Theory of Why A.I. Makes Your Life More Annoying",
-          "deck": "Wasn’t this supposed to get easier?",
-          "link": "https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html",
-          "pub": 1798372806000,
-          "src": "NYT",
-          "srcFull": "New York Times",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "The 45 Most Anticipated TV Shows of 2027",
-      "pub": 1798372804000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "The 45 Most Anticipated TV Shows of 2027",
-          "deck": "From new series like 'Kennedy' and 'God of the Woods' to returning shows like 'The White Lotus' and 'Heated Rivalry'",
-          "link": "https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/",
-          "pub": 1798372804000,
-          "src": "TIME",
-          "srcFull": "TIME",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-      "pub": 1798372800000,
-      "lean": "ll",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-          "deck": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others.",
-          "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-          "pub": 1798372800000,
-          "src": "NPR",
-          "srcFull": "NPR",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "How AI Can Help Grow Your Small Business In 2027",
-      "pub": 1798372800000,
-      "lean": "ct",
-      "cat": "Technology",
-      "single": true,
-      "versions": [
-        {
-          "title": "How AI Can Help Grow Your Small Business In 2027",
-          "deck": "Forbes' expert contributors show you how you can use AI to automate tasks and reach new customers, freeing up time to focus on growing your business.",
-          "link": "https://www.forbes.com/sites/dearbeawalker/2026/12/27/how-ai-can-help-grow-your-small-business-in-2027/",
-          "pub": 1798372800000,
-          "src": "FORB",
-          "srcFull": "Forbes",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "Pagans Are Having a Revival Too",
-      "pub": 1798372800000,
-      "lean": "lr",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Pagans Are Having a Revival Too",
-          "deck": "Just look at Christmas.",
-          "link": "https://thedispatch.com/newsletter/dispatch-faith/pagan-revival-gen-z-christianity/",
-          "pub": 1798372800000,
-          "src": "DISP",
-          "srcFull": "The Dispatch",
-          "lean": "lr"
-        }
-      ]
-    },
-    {
-      "title": "China concludes probes on US trade barriers",
-      "pub": 1798372051000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "China concludes probes on US trade barriers",
-          "deck": "China's Ministry of Commerce was looking into whether U.",
-          "link": "https://www.newsnationnow.com/world/china-investigation-us-trade-barriers/",
-          "pub": 1798372051000,
-          "src": "NWSN",
-          "srcFull": "NewsNation",
-          "lean": "ct"
-        }
-      ]
-    },
-    {
-      "title": "How Trump is destroying his best chance at a legacy",
-      "pub": 1798371000000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "How Trump is destroying his best chance at a legacy",
-          "deck": "It has become clear that Trump views the Dow and the Nasdaq as the real measures of his administration’s success.",
-          "link": "https://www.washingtonpost.com/opinions/2026/12/27/trump-keeps-pumping-up-stocks-it-will-destroy-his-legacy/",
-          "pub": 1798371000000,
-          "src": "WaPo",
-          "srcFull": "Washington Post",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "The DNA that reveals cancer might also help doctors fight it",
-      "pub": 1798371000000,
-      "lean": "ll",
-      "cat": "Opinion",
-      "single": true,
-      "versions": [
-        {
-          "title": "The DNA that reveals cancer might also help doctors fight it",
-          "deck": "Cancer and DNA, health care transparency and the Lincoln Memorial, in readers' eyes.",
-          "link": "https://www.washingtonpost.com/opinions/2026/12/27/dna-that-reveals-cancer-might-also-help-doctors-fight-it/",
-          "pub": 1798371000000,
-          "src": "WaPo",
-          "srcFull": "Washington Post",
-          "lean": "ll"
-        }
-      ]
-    },
-    {
-      "title": "Licensing Laws Protect Doctors From Competition. Patients Pay the Price.",
-      "pub": 1798369254000,
-      "lean": "ct",
-      "cat": "Politics",
-      "single": true,
-      "versions": [
-        {
-          "title": "Licensing Laws Protect Doctors From Competition. Patients Pay the Price.",
-          "deck": "States can make healthcare cheaper by letting nurse practitioners and pharmacists do more.",
-          "link": "https://reason.com/2026/12/27/free-the-pharmacists-and-nurse-practitioners/",
-          "pub": 1798369254000,
-          "src": "REAS",
-          "srcFull": "Reason",
-          "lean": "ct"
         }
       ]
     }
